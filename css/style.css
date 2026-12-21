@@ -504,3 +504,13 @@ mark.hl{background:var(--star-soft);color:var(--ink);border-radius:3px;padding:0
 @media (prefers-reduced-motion: reduce){
   .theme-switch .ts-knob,.theme-switch .ts-ico{transition:none}
 }
+
+/* Note personnelle rapide dans la fiche */
+.d-note-box{border:1px solid var(--star);background:var(--star-soft);border-radius:9px;padding:10px 12px;margin:0 0 14px;display:flex;flex-direction:column;gap:6px}
+.d-note-box[hidden]{display:none}
+.d-note-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 12px/1.2 var(--f-display);text-transform:uppercase;letter-spacing:.05em;color:var(--ink)}
+.d-note-box textarea{width:100%;min-height:68px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:7px 9px;font:14px/1.45 var(--f-body);resize:vertical}
+.btn.note-on{background:var(--star-soft);border-color:var(--star);color:var(--ink)}
+@media (max-width:760px){
+  .d-note-box textarea{font-size:16px}
+}

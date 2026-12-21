@@ -545,16 +545,24 @@ function renderDetail(){
     return;
   }
   var f = d.f, idx = current.indexOf(d), on = fav.has(d.id), inCmp = profile.compare.indexOf(d.id) >= 0;
+  var curNote = profile.notes[d.id] ? String(profile.notes[d.id]) : "";
+  var hasNote = !!curNote.trim();
   var h = '<div class="d-inner">';
   h += '<div class="d-bar">' +
        '<button class="btn close-detail" type="button" data-close>← Liste</button>' +
        '<button class="btn' + (on ? " on" : "") + '" type="button" data-star="' + d.id + '" aria-pressed="' + on + '">' + STAR + (on ? "Dans ma sélection" : "Ajouter") + '</button>' +
        '<button class="btn' + (inCmp ? " cmp-on" : "") + '" type="button" data-cmp="' + d.id + '" aria-pressed="' + inCmp + '">' + (inCmp ? "✓ Comparé" : "Comparer") + '</button>' +
+       '<button class="btn' + (hasNote ? " note-on" : "") + '" type="button" data-note-toggle="' + d.id + '" aria-expanded="' + hasNote + '">' + (hasNote ? "Note ✓" : "Note") + '</button>' +
        '<button class="btn" type="button" data-copy="' + d.id + '">Copier</button>' +
        '<span class="sp"></span>' +
        '<button class="btn" type="button" data-step="-1"' + (idx > 0 ? "" : " disabled") + ' aria-label="Vœu précédent">←</button>' +
        '<span class="hint num">' + (idx >= 0 ? (idx + 1) + " / " + current.length : "hors filtre") + '</span>' +
        '<button class="btn" type="button" data-step="1"' + (idx >= 0 && idx < current.length - 1 ? "" : " disabled") + ' aria-label="Vœu suivant">→</button>' +
+       '</div>';
+  h += '<div class="d-note-box" id="dNoteBox"' + (hasNote ? '' : ' hidden') + '>' +
+       '<div class="d-note-head"><span>Ma note personnelle (locale)</span>' +
+       '<button class="linkbtn" type="button" data-note-clear="' + d.id + '">Effacer</button></div>' +
+       '<textarea id="dNoteInput" data-detail-note="' + d.id + '" placeholder="Écrivez une note sur ce vœu (même sans l\'ajouter à votre sélection)…">' + esc(curNote) + '</textarea>' +
        '</div>';
   h += '<p class="eyebrow">Vœu n° ' + d.id + ' sur le site · départ ' + esc(yearLabel(d.y)) + '</p>';
   h += '<h2 class="d-title">' + esc(d.t) + '</h2>';
@@ -1178,10 +1186,45 @@ document.getElementById("detail").addEventListener("click", function(e){
   var b = e.target.closest("button"); if (!b) return;
   if (b.dataset.star){ toggleFav(+b.dataset.star); }
   else if (b.dataset.cmp){ toggleCompare(+b.dataset.cmp); }
+  else if (b.dataset.noteToggle){
+    var box = document.getElementById("dNoteBox");
+    var ta = document.getElementById("dNoteInput");
+    if (box){
+      var show = box.hidden;
+      box.hidden = !show;
+      b.setAttribute("aria-expanded", show ? "true" : "false");
+      if (show && ta) ta.focus();
+    }
+  }
+  else if (b.dataset.noteClear){
+    var nid = +b.dataset.noteClear;
+    delete profile.notes[nid];
+    saveProfile();
+    renderList();
+    renderDetail();
+    toast("Note effacée");
+  }
   else if (b.dataset.copy){ copy(ficheText(BY[+b.dataset.copy]), "Fiche copiée"); }
   else if (b.dataset.step){ step(+b.dataset.step); }
   else if (b.hasAttribute("data-open-profile")){ openProfileModal(); }
   else if (b.hasAttribute("data-close")){ openSheet(false); }
+});
+document.getElementById("detail").addEventListener("input", function(e){
+  var ta = e.target;
+  if (ta.dataset && ta.dataset.detailNote){
+    var nid = +ta.dataset.detailNote;
+    var val = ta.value;
+    if (val.trim()) profile.notes[nid] = val;
+    else delete profile.notes[nid];
+    saveProfile();
+    renderList();
+    var tbtn = document.querySelector('#detail [data-note-toggle="' + nid + '"]');
+    if (tbtn){
+      var has = !!val.trim();
+      tbtn.classList.toggle("note-on", has);
+      tbtn.textContent = has ? "Note ✓" : "Note";
+    }
+  }
 });
 var FILTERS_COLLAPSED_KEY = "amway-voeux-filters-collapsed-v1";
 var appEl = document.querySelector(".app");
