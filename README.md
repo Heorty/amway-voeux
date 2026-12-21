@@ -7,13 +7,27 @@ Application statique, sans dépendance ni étape de build : HTML + CSS + JavaScr
 ## Structure
 
 ```
-index.html          structure de la page
-css/style.css       styles (thèmes clair/sombre)
-js/app.js           logique : filtres, tri, recherche, fiches, sélection
-data/voeux.json     les 333 vœux, un par ligne (diffs Git lisibles)
-scripts/            outils de maintenance (vérification des données)
-deploy/             exemple de vhost Apache et script de déploiement
+index.html            structure de la page
+css/style.css         styles (thèmes clair/sombre)
+js/app.js             logique : filtres, tri, recherche, fiches, profil, comparateur
+data/voeux.json       les 333 vœux, un par ligne (diffs Git lisibles)
+data/classements.json classements historiques (2023-24 et 2025-26) reliés aux vœux
+data/classements.csv  même historique au format CSV tabulaire
+data/locations.json   coordonnées géographiques (ville/pays) pour la carte
+data/city_photos.json photos Wikipédia cliquables des villes / lieux
+data/photos.json      logos officiels (via domaine) et liens Wikipédia des écoles
+scripts/              outils de maintenance (vérification des données)
+deploy/               exemple de vhost Apache et script de déploiement
 ```
+
+## Fonctionnalités ajoutées
+
+- **Profil local** (`localStorage`) : saisie de son rang, classement ordonné de sa sélection (`↑` / `↓`), notes personnelles par vœu, export/import JSON et export CSV.
+- **Classements historiques & écart** : affichage du rang min/max des campagnes précédentes (`2025-26 2A`, `2023-24 1A/2A/2B`) et indication directe au-dessus / en dessous de son rang avec le nombre de places d'écart.
+- **Comparateur côte à côte** : comparaison jusqu'à 4 vœux (places, langue, frais, tests, rangs historiques, écart).
+- **Filtres étendus & partage** : ajout de **Campus 2A**, **Double diplôme**, **Frais de scolarité**, **Accessibilité (vs mon rang)**, sauvegarde automatique des filtres dans l'URL et bouton « Partager les filtres ».
+- **Thème clair / sombre** : bouton de bascule dans l'en-tête.
+- **Liens Wikipédia** : accès direct aux pages Wikipédia de la ville et du pays dans chaque fiche.
 
 ## Lancer en local
 
