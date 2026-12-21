@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vœux de mobilité AMWay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <h1>Vœux de mobilité AMWay</h1>
+      <p>333 parcours relevés sur amway.ensam.eu le 14 novembre 2026</p>
+    </div>
+    <label class="search" for="q">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Rechercher une école, une ville, un mot dans les fiches…" autocomplete="off" aria-label="Rechercher dans les vœux">
+      <kbd>/</kbd>
+    </label>
+    <button class="btn filters-toggle" id="openFilters" type="button" aria-controls="filters">Filtres <span id="nActive" class="num"></span></button>
+  </header>
+
+  <div class="main">
+    <aside class="filters" id="filters" aria-label="Filtres">
+      <div class="f-head"><h2>Filtrer</h2><button class="linkbtn" id="reset" type="button">Tout effacer</button></div>
+      <button class="btn fav-filter" id="favFilter" type="button" aria-pressed="false">
+        <span style="display:inline-flex;gap:6px;align-items:center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ma sélection seulement</span>
+        <span class="num" id="favCount">0</span>
+      </button>
+      <div id="facets"></div>
+      <div class="source">
+        <p>Données recopiées du site AMWay. Vérifiez chaque fiche sur le site avant de formuler vos vœux.</p>
+        <p>Raccourcis : <kbd>/</kbd> recherche, <kbd>j</kbd> <kbd>k</kbd> vœu suivant ou précédent.</p>
+        <p>Votre sélection est gardée dans ce navigateur uniquement. Utilisez « Copier ma sélection » pour la conserver ailleurs.</p>
+      </div>
+    </aside>
+
+    <section class="listcol" id="listcol" aria-label="Liste des vœux">
+      <div class="summary">
+        <div class="sumrow">
+          <div class="stats" id="stats"></div>
+          <label class="sort" for="sort">Trier par
+            <select id="sort">
+              <option value="pays">Pays</option>
+              <option value="places">Places (décroissant)</option>
+              <option value="nom">Nom du parcours</option>
+              <option value="site">Ordre du site</option>
+            </select>
+          </label>
+          <button class="btn" id="copyFav" type="button" hidden>Copier ma sélection</button>
+        </div>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div id="list"></div>
+    </section>
+
+    <article class="detail" id="detail" aria-label="Fiche du vœu" aria-live="polite"></article>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="copybox" id="copybox"><div><b>Copiez le texte ci-dessous</b><textarea id="copyText" readonly></textarea><button class="btn" id="copyClose" type="button">Fermer</button></div></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
