@@ -908,5 +908,33 @@
     "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_technique_d'Istanbul",
     "domain": "itu.edu.tr",
     "source": "logo"
+  },
+  "ENSAM  Casablanca": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "ENSAM Casablanca",
+    "wiki": "",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "HU Ankara": {
+    "img": "https://www.google.com/s2/favicons?domain=hacettepe.edu.tr&sz=128",
+    "alt": "Hacettepe University",
+    "wiki": "https://en.wikipedia.org/wiki/Hacettepe_University",
+    "domain": "hacettepe.edu.tr",
+    "source": "logo"
+  },
+  "Université Catholique de Rio": {
+    "img": "https://www.google.com/s2/favicons?domain=puc-rio.br&sz=128",
+    "alt": "Pontifical Catholic University of Rio de Janeiro",
+    "wiki": "https://en.wikipedia.org/wiki/Pontifical_Catholic_University_of_Rio_de_Janeiro",
+    "domain": "puc-rio.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Sao Carlos": {
+    "img": "https://www.google.com/s2/favicons?domain=ufscar.br&sz=128",
+    "alt": "Federal University of São Carlos",
+    "wiki": "https://en.wikipedia.org/wiki/Federal_University_of_S%C3%A3o_Carlos",
+    "domain": "ufscar.br",
+    "source": "logo"
   }
 }

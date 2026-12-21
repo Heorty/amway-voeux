@@ -653,5 +653,30 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%C4%B0stanbul_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.svg/langfr-330px-%C4%B0stanbul_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Istanbul",
     "wiki": "https://fr.wikipedia.org/wiki/Istanbul"
+  },
+  "ENSAM  Casablanca|Casablanca|Maroc": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Casablanca_mix.jpg/330px-Casablanca_mix.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Casablanca",
+    "wiki": "https://fr.wikipedia.org/wiki/Casablanca"
+  },
+  "ENSAM Angers (Laval)||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ch%C3%A2teau_Vieux_Laval_2.JPG/330px-Ch%C3%A2teau_Vieux_Laval_2.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Laval (Mayenne)",
+    "wiki": "https://fr.wikipedia.org/wiki/Laval_(Mayenne)"
+  },
+  "HU Ankara|ANKARA|Turquie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ankara_Montage_2020.jpg/330px-Ankara_Montage_2020.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Ankara",
+    "wiki": "https://fr.wikipedia.org/wiki/Ankara"
+  },
+  "Université Catholique de Rio|Rio de Janeiro|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bandeira_da_cidade_do_Rio_de_Janeiro.svg/langfr-330px-Bandeira_da_cidade_do_Rio_de_Janeiro.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Rio de Janeiro",
+    "wiki": "https://fr.wikipedia.org/wiki/Rio_de_Janeiro"
+  },
+  "Université Fédérale de Sao Carlos||Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Bandeira_de_S%C3%A3o_Carlos.svg/langfr-330px-Bandeira_de_S%C3%A3o_Carlos.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "São Carlos",
+    "wiki": "https://fr.wikipedia.org/wiki/S%C3%A3o_Carlos"
   }
 }

@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a6a65">
+<link rel="manifest" href="manifest.json">
 <title>Vœux de mobilité AMWay</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,6 +25,10 @@
       <kbd>/</kbd>
     </label>
     <div class="top-actions">
+      <button class="btn" id="openMap" type="button" title="Voir les vœux filtrés sur une carte">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></svg>
+        <span>Carte</span>
+      </button>
       <button class="btn" id="openCompare" type="button" title="Comparer jusqu'à 4 vœux">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg>
         <span>Comparer</span>
@@ -57,6 +64,10 @@
       <button class="btn fav-filter" id="favFilter" type="button" aria-pressed="false">
         <span style="display:inline-flex;gap:6px;align-items:center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ma sélection seulement</span>
         <span class="num" id="favCount">0</span>
+      </button>
+      <button class="btn hidden-filter" id="hiddenFilter" type="button" aria-pressed="false" hidden>
+        <span>Afficher les masqués</span>
+        <span class="num" id="hiddenCount">0</span>
       </button>
       <div id="facets"></div>
       <div class="source">
@@ -114,8 +125,18 @@
           <input type="text" id="welcomeNameInput" placeholder="ex. Alice" maxlength="60" autocomplete="given-name" autofocus>
         </div>
         <div class="field-row">
+          <label class="field-lbl" for="welcomeLevelInput">Mon année / étape actuelle</label>
+          <select id="welcomeLevelInput">
+            <option value="">Tout afficher (1A, 2A, 2B, 2C)</option>
+            <option value="1A">1A (départs 2027-28)</option>
+            <option value="2A">2A (départs 2026-27)</option>
+            <option value="2B">2B</option>
+            <option value="2C">2C</option>
+          </select>
+        </div>
+        <div class="field-row">
           <label class="field-lbl" for="welcomeRankInput">Classement</label>
-          <input type="number" id="welcomeRankInput" min="1" max="5000" step="1" placeholder="ex. 350">
+          <input type="number" id="welcomeRankInput" min="1" max="10000" step="1" placeholder="ex. 350">
         </div>
         <div class="form-actions">
           <button class="btn primary" type="submit">Enregistrer</button>
@@ -141,6 +162,22 @@
   </div>
 </div>
 
+<!-- Modale Carte globale -->
+<div class="modal" id="mapModal" role="dialog" aria-modal="true" aria-labelledby="mapTitle" hidden>
+  <div class="modal-card modal-xl">
+    <div class="modal-head">
+      <div>
+        <h2 id="mapTitle">Carte des vœux filtrés</h2>
+        <p class="hint" id="mapSubtitle">Visualisez les destinations correspondant à vos filtres actifs.</p>
+      </div>
+      <button class="btn" type="button" data-close-modal="mapModal">Fermer</button>
+    </div>
+    <div class="modal-body" style="padding:0;overflow:hidden">
+      <div id="globalMap" class="global-map"></div>
+    </div>
+  </div>
+</div>
+
 <!-- Modale Comparateur -->
 <div class="modal" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle" hidden>
   <div class="modal-card modal-xl">
@@ -149,7 +186,8 @@
         <h2 id="compareTitle">Comparateur de vœux</h2>
         <p class="hint">Comparez jusqu'à 4 vœux côte à côte.</p>
       </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+        <label class="cmp-diff-toggle"><input type="checkbox" id="cmpDiffOnly"> Masquer les lignes identiques</label>
         <button class="btn" type="button" id="cmpLoadTop">Charger mon Top 4</button>
         <button class="btn" type="button" id="cmpClear">Vider</button>
         <button class="btn" type="button" data-close-modal="compareModal">Fermer</button>
@@ -164,6 +202,7 @@
 <div class="toast" id="toast" role="status"></div>
 <div class="copybox" id="copybox"><div><b>Copiez le texte ci-dessous</b><textarea id="copyText" readonly></textarea><button class="btn" id="copyClose" type="button">Fermer</button></div></div>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -784,5 +784,35 @@
     "lon": 12.2886,
     "label": "Trollhättan, Suède",
     "level": "city"
+  },
+  "ENSAM  Casablanca|Casablanca|Maroc": {
+    "lat": 33.5731,
+    "lon": -7.5898,
+    "label": "Casablanca, Maroc",
+    "level": "city"
+  },
+  "ENSAM Angers (Laval)||France": {
+    "lat": 48.0698,
+    "lon": -0.77,
+    "label": "Laval, France",
+    "level": "city"
+  },
+  "HU Ankara|ANKARA|Turquie": {
+    "lat": 39.9334,
+    "lon": 32.8597,
+    "label": "Ankara, Turquie",
+    "level": "city"
+  },
+  "Université Catholique de Rio|Rio de Janeiro|Brésil": {
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "label": "Rio de Janeiro, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Sao Carlos||Brésil": {
+    "lat": -22.0087,
+    "lon": -47.8909,
+    "label": "São Carlos, Brésil",
+    "level": "city"
   }
 }

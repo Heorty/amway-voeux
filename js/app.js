@@ -17,7 +17,7 @@ function initTheme(){
   try { saved = localStorage.getItem(THEME_KEY); } catch(e){}
   applyTheme(saved);
   var btn = document.getElementById("themeToggle");
-  var animT, spinT;
+  var animT;
   if (btn){
     btn.addEventListener("click", function(ev){
       var cur = document.documentElement.getAttribute("data-theme");
@@ -54,14 +54,15 @@ Promise.all([
   fetch("data/classements.json").then(function(r){ return r.ok ? r.json() : []; }).catch(function(){ return []; }),
   fetch("data/photos.json").then(function(r){ return r.ok ? r.json() : {}; }).catch(function(){ return {}; }),
   fetch("data/locations.json").then(function(r){ return r.ok ? r.json() : {}; }).catch(function(){ return {}; }),
-  fetch("data/city_photos.json").then(function(r){ return r.ok ? r.json() : {}; }).catch(function(){ return {}; })
+  fetch("data/city_photos.json").then(function(r){ return r.ok ? r.json() : {}; }).catch(function(){ return {}; }),
+  fetch("data/meta.json").then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
 ])
-  .then(function(res){ main(res[0], res[1] || [], res[2] || {}, res[3] || {}, res[4] || {}); })
+  .then(function(res){ main(res[0], res[1] || [], res[2] || {}, res[3] || {}, res[4] || {}, res[5]); })
   .catch(function(e){
     document.getElementById("list").textContent = "Impossible de charger data/voeux.json (" + e.message + "). Servez le dossier avec un serveur HTTP : voir le README.";
   });
 
-function main(D, CL_RAW, PHOTOS, LOCATIONS, CITY_PHOTOS){
+function main(D, CL_RAW, PHOTOS, LOCATIONS, CITY_PHOTOS, META){
 var BY = {}; D.forEach(function(d){ BY[d.id] = d; });
 function getPhoto(d){ return (d && d.e && PHOTOS[d.e]) ? PHOTOS[d.e] : null; }
 function getLoc(d){
@@ -106,13 +107,42 @@ function schoolWikiUrl(d){
   if (ph && ph.wiki) return ph.wiki;
   return "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=" + encodeURIComponent(String(d.e || "").trim());
 }
-function classifyFrais(raw){
+function classifyBudgetEur(raw){
   var s = norm(raw || "").trim();
   if (!s) return "Non précisé";
-  if (/^(0|0\s*eur|0\s*euro|0\s*euros|aucun|aucune|aucuns|gratuit|gratuite|sans frais|exonere)/.test(s)) return "Gratuit / 0 €";
-  if (/\b(0\s*€|0\s*eur|0\s*euro|aucun frais|pas de frais|exemption|exoneration totale)\b/.test(s)) return "Gratuit / 0 €";
-  if (/\d/.test(s)) return "Payant";
-  return "Non précisé";
+  if (/^(0|0\s*eur|0\s*euro|0\s*euros|aucun|aucune|aucuns|gratuit|gratuite|sans frais|exonere)/.test(s)) return "0 € (gratuit)";
+  if (/\b(0\s*€|0\s*eur|0\s*euro|aucun frais|pas de frais|exemption|exoneration totale)\b/.test(s)) return "0 € (gratuit)";
+  var rate = 1.0;
+  if (/\b(aud|austral)/.test(s)) rate = 0.60;
+  else if (/\b(cad|canad)/.test(s)) rate = 0.67;
+  else if (/\b(nzd|neo[- ]zeland)/.test(s)) rate = 0.55;
+  else if (/\b(usd|us\b|americain|etat-unis|etats-unis)/.test(s) || /\$/.test(s)) rate = 0.92;
+  else if (/\b(gbp|livre)\b/.test(s) || /£/.test(s)) rate = 1.17;
+  var cleaned = s.replace(/\b20\d{2}\b/g, "");
+  var nums = (cleaned.match(/\d[\d\s.,]*/g) || []).map(function(m){
+    return parseFloat(m.replace(/\s+/g, "").replace(",", "."));
+  }).filter(function(n){ return !isNaN(n) && n > 0; });
+  if (!nums.length) return "Non précisé";
+  var eur = Math.max.apply(null, nums) * rate;
+  if (eur <= 0) return "0 € (gratuit)";
+  if (eur < 2000) return "< 2 000 €";
+  if (eur <= 10000) return "2 000 – 10 000 €";
+  return "> 10 000 €";
+}
+function classifyLangTest(raw){
+  var s = norm(raw || "").trim();
+  if (!s) return ["Non précisé"];
+  var out = [];
+  if (/\b(aucun|pas de test|sans test|non requis|pas obligatoire|pas necessaire|aucune certification|aucun diplome)\b/.test(s)){
+    out.push("Aucun test requis");
+  }
+  if (/\btoeic\b/.test(s)) out.push("TOEIC suffisant");
+  if (/\b(ielts|toefl)\b/.test(s)) out.push("IELTS / TOEFL requis");
+  if (/\b(testdaf|goethe|dele|siele|jlpt|hsk|cambridge|dalf|delf|celi|cils|tcf|tef|duolingo)\b/.test(s)){
+    out.push("Autre certification");
+  }
+  if (!out.length) out.push("Non précisé");
+  return out;
 }
 
 /* Indexation des classements historiques */
@@ -160,7 +190,7 @@ var TS_SHORT = {
   "Reconnaissance académique - 3ème année complète":"3e année complète",
   "Unité d'expertise en contrat de professionnalisation":"Unité d'expertise · contrat pro"
 };
-var AFF_LABEL = {"1A":"Vœux 1A 2025-26","2A":"Vœux 2A 2025-26","2B":"Vœux 2B 2025-26","2C":"2C 2026-27"};
+var AFF_LABEL = {"1A":"Vœux 1A 2025-26","2A":"Vœux 2A 2026-27","2B":"Vœux 2B 2025-26","2C":"2C 2026-27"};
 function yearLabel(y){ return y ? "20" + y.slice(0,2) + "-" + y.slice(2) : ""; }
 
 D.forEach(function(d){
@@ -168,7 +198,8 @@ D.forEach(function(d){
   for (var k in d.f) parts.push(d.f[k]);
   d.hay = norm(parts.join(" \n "));
   d.isDD = /double/i.test(d.ts) || /double\s*dipl/i.test(d.t);
-  d.fraisCat = classifyFrais(d.f["Frais de scolarité chez partenaire"]);
+  d.fraisCat = classifyBudgetEur(d.f["Frais de scolarité chez partenaire"]);
+  d.langTestCats = classifyLangTest(d.f["Tests de langue nécessaire"]);
   d.campus = d.f["Campus 2A"] ? d.f["Campus 2A"].trim() : "";
   d.t = d.t.replace(/\s*_\s*/g, " · ").replace(/\s{2,}/g, " ").trim();
   d.hist = HIST[d.id] || [];
@@ -177,7 +208,10 @@ D.forEach(function(d){
 
 var paysTotal = new Set(D.map(function(d){ return d.p; })).size;
 var sub = document.getElementById("subtitle");
-if (sub) sub.textContent = D.length + " parcours · " + paysTotal + " pays · relevés sur amway.ensam.eu le 14 novembre 2026";
+if (sub){
+  var metaTxt = (META && META.source && META.updated) ? " · relevés sur " + META.source + " le " + META.updated : "";
+  sub.textContent = D.length + " parcours · " + paysTotal + " pays" + metaTxt;
+}
 
 /* Profil utilisateur (rang, classement ordonné des favoris, notes, comparateur) */
 var OLD_FAV_KEY = "amway-voeux-selection-v1";
@@ -186,16 +220,18 @@ var ONBOARD_KEY = "amway-voeux-onboarded-v1";
 var MAX_CMP = 4;
 
 function loadProfile(){
-  var p = { name: "", rank: null, order: [], notes: {}, compare: [] };
+  var p = { name: "", level: "", rank: null, order: [], hidden: [], notes: {}, compare: [] };
   try {
     var raw = localStorage.getItem(PROFILE_KEY);
     if (raw){
       var parsed = JSON.parse(raw);
       if (parsed && typeof parsed === "object"){
         if (typeof parsed.name === "string") p.name = parsed.name.trim().slice(0, 60);
+        if (["1A","2A","2B","2C"].indexOf(parsed.level) >= 0) p.level = parsed.level;
         var r = parseInt(parsed.rank, 10);
         p.rank = (!isNaN(r) && r > 0) ? r : null;
         if (Array.isArray(parsed.order)) p.order = parsed.order.map(Number).filter(function(id){ return !!BY[id]; });
+        if (Array.isArray(parsed.hidden)) p.hidden = parsed.hidden.map(Number).filter(function(id){ return !!BY[id]; });
         if (parsed.notes && typeof parsed.notes === "object") p.notes = parsed.notes;
         if (Array.isArray(parsed.compare)) p.compare = parsed.compare.map(Number).filter(function(id){ return !!BY[id]; }).slice(0, MAX_CMP);
       }
@@ -205,21 +241,47 @@ function loadProfile(){
       if (Array.isArray(old)) p.order = old.map(Number).filter(function(id){ return !!BY[id]; });
     }
   } catch(e){}
-  // Dédupliquer l'ordre
+  // Dédupliquer l'ordre et masqués
   var seen = new Set();
   p.order = p.order.filter(function(id){ if (seen.has(id)) return false; seen.add(id); return true; });
+  var seenH = new Set();
+  p.hidden = p.hidden.filter(function(id){ if (seenH.has(id)) return false; seenH.add(id); return true; });
   return p;
 }
 var profile = loadProfile();
 var fav = new Set(profile.order);
+var hiddenSet = new Set(profile.hidden);
 
 function saveProfile(){
   fav = new Set(profile.order);
+  hiddenSet = new Set(profile.hidden);
   try {
     localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
     localStorage.setItem(OLD_FAV_KEY, JSON.stringify(profile.order));
   } catch(e){}
   updateHeaderBadges();
+}
+var saveProfT;
+function saveProfileDebounced(){
+  clearTimeout(saveProfT);
+  saveProfT = setTimeout(saveProfile, 300);
+}
+function syncNotePill(id){
+  var li = document.querySelector('[data-li="' + id + '"] .r-meta');
+  if (!li) return;
+  var text = profile.notes[id] ? String(profile.notes[id]).trim() : "";
+  var pill = li.querySelector(".note-pill");
+  if (text){
+    if (!pill){
+      pill = document.createElement("span");
+      pill.className = "note-pill";
+      pill.textContent = "Note";
+      li.appendChild(pill);
+    }
+    pill.title = text;
+  } else if (pill){
+    pill.remove();
+  }
 }
 
 function updateHeaderBadges(){
@@ -247,15 +309,16 @@ var FACETS = [
   {k:"ts", label:"Type de parcours suivi", get:function(d){return [d.ts];}},
   {k:"dd", label:"Double diplôme", get:function(d){return [d.isDD ? "Oui" : "Non"];}, order:["Oui","Non"]},
   {k:"lg", label:"Langue d'enseignement", get:function(d){return d.lg;}},
+  {k:"ltest", label:"Test de langue requis", get:function(d){return d.langTestCats;}, order:["Aucun test requis","TOEIC suffisant","IELTS / TOEFL requis","Autre certification","Non précisé"]},
   {k:"th", label:"Thème", get:function(d){return d.th;}, show:8},
-  {k:"frais", label:"Frais de scolarité", get:function(d){return [d.fraisCat];}, order:["Gratuit / 0 €","Payant","Non précisé"]},
+  {k:"frais", label:"Budget frais estimé (€)", get:function(d){return [d.fraisCat];}, order:["0 € (gratuit)","< 2 000 €","2 000 – 10 000 €","> 10 000 €","Non précisé"]},
   {k:"s", label:"Nombre de semestres", get:function(d){return d.s ? [String(d.s)] : [];}, fmt:function(v){return v + " semestre" + (v > 1 ? "s" : "");}, order:["1","2","3","4"], fold:true},
   {k:"y", label:"Année de départ", get:function(d){return [d.y];}, fmt:yearLabel, order:["2627","2728"], fold:true},
   {k:"campus", label:"Campus 2A", get:function(d){return d.campus ? [d.campus] : [];}, fold:true},
   {k:"tp", label:"Type de parcours", get:function(d){return [d.tp];}, fold:true}
 ];
 
-var state = {q:"", dest:"all", onlyFav:false, sort:"pays", cur:null, sel:{}, expanded:{}};
+var state = {q:"", dest:"all", onlyFav:false, showHidden:false, sharedSel:null, sort:"pays", cur:null, sel:{}, expanded:{}};
 FACETS.forEach(function(f){ state.sel[f.k] = new Set(); });
 var current = [];
 
@@ -282,6 +345,11 @@ function loadFiltersFromUrl(){
   var dest = params.get("dest");
   if (dest === "fr" || dest === "ext") state.dest = dest;
   if (params.get("fav") === "1") state.onlyFav = true;
+  var selParam = params.get("sel");
+  if (selParam){
+    var ids = selParam.split(",").map(Number).filter(function(id){ return !!BY[id]; });
+    if (ids.length) state.sharedSel = ids;
+  }
   var sort = params.get("sort");
   if (sort && ["pays","places","rang_asc","rang_desc","nom","site"].indexOf(sort) >= 0){
     state.sort = sort;
@@ -296,6 +364,8 @@ function loadFiltersFromUrl(){
 }
 
 function matches(d, except){
+  if (state.sharedSel && state.sharedSel.indexOf(d.id) < 0) return false;
+  if (!state.showHidden && !state.sharedSel && hiddenSet.has(d.id)) return false;
   if (state.onlyFav && !fav.has(d.id)) return false;
   if (state.dest === "fr" && d.p !== "France") return false;
   if (state.dest === "ext" && d.p === "France") return false;
@@ -450,15 +520,20 @@ function itemHTML(d){
     meta += '<span class="rank-pill" title="Rang max ' + esc(d.latest.annee + " " + d.latest.etape) + '">Rang max ' + d.latest.rang_max + '</span>';
     if (rd) meta += '<span class="rank-pill ' + rd.cls + '">' + esc(rd.short) + '</span>';
   }
+  if (d.latest && d.latest.places != null && d.latest.inscrits != null && d.latest.inscrits < d.latest.places){
+    var libres = d.latest.places - d.latest.inscrits;
+    meta += '<span class="tension-pill" title="' + d.latest.inscrits + ' inscrits pour ' + d.latest.places + ' places en ' + esc(d.latest.annee) + '">Non complet (' + libres + ' libre' + (libres > 1 ? "s" : "") + ')</span>';
+  }
   if (profile.notes[d.id] && String(profile.notes[d.id]).trim()){
     meta += '<span class="note-pill" title="' + esc(profile.notes[d.id]) + '">Note</span>';
   }
   var on = fav.has(d.id);
+  var isHid = hiddenSet.has(d.id);
   var inCmp = profile.compare.indexOf(d.id) >= 0;
   var ordIdx = profile.order.indexOf(d.id);
   var ph = getPhoto(d);
   var thumb = ph && ph.img ? '<img class="r-thumb logo-mode" src="' + esc(ph.img) + '" alt="' + esc(ph.alt || d.e) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '';
-  return '<li class="item' + (state.cur === d.id ? " cur" : "") + '" data-li="' + d.id + '">' +
+  return '<li class="item' + (state.cur === d.id ? " cur" : "") + (isHid ? " is-hidden" : "") + '" data-li="' + d.id + '">' +
     thumb +
     '<button type="button" class="row" data-id="' + d.id + '">' +
       '<span class="r-title">' + (ordIdx >= 0 ? '<span class="aff" style="margin-right:6px">#' + (ordIdx + 1) + '</span>' : '') + hlText(d.t) + '</span>' +
@@ -490,20 +565,33 @@ function renderList(){
   document.getElementById("reset").disabled = !nA;
 
   var h = "";
+  if (state.sharedSel){
+    h += '<div class="shared-banner">' +
+         '<span>Affichage d\'une <b>sélection partagée</b> (' + state.sharedSel.length + ' vœux)</span>' +
+         '<span style="display:flex;gap:6px"><button class="btn" type="button" data-adopt-shared>Importer</button><button class="btn" type="button" data-clear-shared>Fermer</button></span>' +
+         '</div>';
+  }
   if (!current.length){
-    h = '<div class="empty"><p>Aucun vœu ne correspond à ces critères.</p><button class="btn" type="button" data-reset>Effacer les filtres</button></div>';
+    h += '<div class="empty"><p>Aucun vœu ne correspond à ces critères.</p><button class="btn" type="button" data-reset>Effacer les filtres</button></div>';
   } else if (state.sort === "pays"){
     var g = null, buf = [];
     var flush = function(){ if (g !== null){ h += '<div class="group"><span>' + esc(g) + '</span><span>' + buf.length + '</span></div><ul class="items">' + buf.map(itemHTML).join("") + '</ul>'; } };
     current.forEach(function(d){ if (d.p !== g){ flush(); g = d.p; buf = []; } buf.push(d); });
     flush();
   } else {
-    h = '<ul class="items" style="padding-top:8px">' + current.map(itemHTML).join("") + '</ul>';
+    h += '<ul class="items" style="padding-top:8px">' + current.map(itemHTML).join("") + '</ul>';
   }
   document.getElementById("list").innerHTML = h;
   document.getElementById("favCount").textContent = fav.size;
   var fb = document.getElementById("favFilter");
   fb.setAttribute("aria-pressed", state.onlyFav); fb.classList.toggle("on", state.onlyFav);
+  var hf = document.getElementById("hiddenFilter");
+  if (hf){
+    hf.hidden = !hiddenSet.size;
+    document.getElementById("hiddenCount").textContent = hiddenSet.size;
+    hf.setAttribute("aria-pressed", state.showHidden);
+    hf.classList.toggle("on", state.showHidden);
+  }
   document.getElementById("copyFav").hidden = !fav.size;
 }
 
@@ -544,7 +632,7 @@ function renderDetail(){
     el.innerHTML = '<div class="d-inner"><p class="hint">Choisissez un vœu dans la liste pour afficher sa fiche complète.</p></div>';
     return;
   }
-  var f = d.f, idx = current.indexOf(d), on = fav.has(d.id), inCmp = profile.compare.indexOf(d.id) >= 0;
+  var f = d.f, idx = current.indexOf(d), on = fav.has(d.id), isHid = hiddenSet.has(d.id), inCmp = profile.compare.indexOf(d.id) >= 0;
   var curNote = profile.notes[d.id] ? String(profile.notes[d.id]) : "";
   var hasNote = !!curNote.trim();
   var h = '<div class="d-inner">';
@@ -553,6 +641,7 @@ function renderDetail(){
        '<button class="btn' + (on ? " on" : "") + '" type="button" data-star="' + d.id + '" aria-pressed="' + on + '">' + STAR + (on ? "Dans ma sélection" : "Ajouter") + '</button>' +
        '<button class="btn' + (inCmp ? " cmp-on" : "") + '" type="button" data-cmp="' + d.id + '" aria-pressed="' + inCmp + '">' + (inCmp ? "✓ Comparé" : "Comparer") + '</button>' +
        '<button class="btn' + (hasNote ? " note-on" : "") + '" type="button" data-note-toggle="' + d.id + '" aria-expanded="' + hasNote + '">' + (hasNote ? "Note ✓" : "Note") + '</button>' +
+       '<button class="btn' + (isHid ? " hide-on" : "") + '" type="button" data-hide="' + d.id + '" aria-pressed="' + isHid + '" title="Masquer ce vœu de la liste principale">' + (isHid ? "Réafficher" : "Masquer") + '</button>' +
        '<button class="btn" type="button" data-copy="' + d.id + '">Copier</button>' +
        '<span class="sp"></span>' +
        '<button class="btn" type="button" data-step="-1"' + (idx > 0 ? "" : " disabled") + ' aria-label="Vœu précédent">←</button>' +
@@ -718,12 +807,13 @@ function renderProfileModal(){
   h += '<div class="prof-box">' +
        '<h3>Sauvegarde &amp; export</h3>' +
        '<div class="export-row">' +
+       '<button class="btn" type="button" id="shareSel">Partager sélection</button>' +
        '<button class="btn" type="button" id="expJson">Exporter JSON</button>' +
        '<button class="btn" type="button" id="expCsv">Exporter CSV</button>' +
        '<button class="btn" type="button" id="impJson">Importer JSON</button>' +
        '<button class="btn" type="button" id="profCopy">Copier texte</button>' +
        '</div>' +
-       '<p class="hint" style="margin:0">Exportez votre rang, votre classement ordonné et vos notes pour les sauvegarder ou les transférer.</p>' +
+       '<p class="hint" style="margin:0">Exportez ou partagez votre sélection par lien (?sel=...) pour la montrer à un parrain ou un ami.</p>' +
        '</div>';
   h += '</div>';
 
@@ -737,7 +827,8 @@ function renderProfileModal(){
       var rd = d.latest && d.latest.rang_max != null ? rankDiffInfo(d.latest.rang_max, profile.rank) : null;
       var inCmp = profile.compare.indexOf(id) >= 0;
       var note = profile.notes[id] || "";
-      h += '<li class="pref-item" data-pref="' + id + '">' +
+      h += '<li class="pref-item" draggable="true" data-pref="' + id + '">' +
+           '<span class="pref-drag" aria-hidden="true" title="Glisser pour réordonner">⠿</span>' +
            '<div class="pref-num">' + (i + 1) + '</div>' +
            '<div class="pref-main">' +
              '<button type="button" class="pref-title" data-pref-open="' + id + '">' + esc(d.t) + '</button>' +
@@ -790,6 +881,11 @@ function renderProfileModal(){
     renderProfileModal();
     toast("Profil réinitialisé");
   });
+  document.getElementById("shareSel").addEventListener("click", function(){
+    if (!profile.order.length){ toast("Ajoutez d'abord des vœux à votre sélection"); return; }
+    var url = location.origin + location.pathname + "?sel=" + profile.order.join(",");
+    copy(url, "Lien de sélection copié");
+  });
   document.getElementById("expJson").addEventListener("click", exportJSON);
   document.getElementById("expCsv").addEventListener("click", exportCSV);
   document.getElementById("impJson").addEventListener("click", function(){ document.getElementById("importFile").click(); });
@@ -814,6 +910,7 @@ function renderCompareModal(){
     ["Début du séjour", function(d){ return d.f["Début du séjour d'études"] ? esc(fmtDate(d.f["Début du séjour d'études"])) : "—"; }],
     ["Langue(s)", function(d){ return esc(d.lg.join(" / ") || "—"); }],
     ["Campus 2A", function(d){ return esc(d.campus || "—"); }],
+    ["Budget estimé (€)", function(d){ return esc(d.fraisCat || "Non précisé"); }],
     ["Frais de scolarité", function(d){ return esc(d.f["Frais de scolarité chez partenaire"] || "Non précisé"); }],
     ["Tests de langue", function(d){ return esc(d.f["Tests de langue nécessaire"] || "—"); }],
     ["Rang min / max (récent)", function(d){
@@ -854,22 +951,116 @@ function renderCompareModal(){
          '</div></div></th>';
   });
   h += '</tr></thead><tbody>';
+  var diffOnlyEl = document.getElementById("cmpDiffOnly");
+  var diffOnly = diffOnlyEl && diffOnlyEl.checked;
   rows.forEach(function(row){
+    var cells = items.map(function(d){ return row[1](d); });
+    if (diffOnly && items.length > 1){
+      var plain = cells.map(function(c){ return c.replace(/<[^>]+>/g, "").trim(); });
+      if (plain.every(function(v){ return v === plain[0]; })) return;
+    }
     h += '<tr><th>' + esc(row[0]) + '</th>';
-    items.forEach(function(d){ h += '<td>' + row[1](d) + '</td>'; });
+    cells.forEach(function(c){ h += '<td>' + c + '</td>'; });
     h += '</tr>';
   });
   h += '</tbody></table></div>';
   body.innerHTML = h;
 }
 
+/* Vue Carte globale (Leaflet) */
+var leafletMap = null, leafletLayer = null;
+function renderGlobalMap(){
+  var el = document.getElementById("globalMap");
+  var subEl = document.getElementById("mapSubtitle");
+  if (!el) return;
+  if (typeof L === "undefined"){
+    el.innerHTML = '<p class="hint" style="padding:20px">La bibliothèque cartographique Leaflet n\'a pas pu être chargée (connexion hors ligne ?).</p>';
+    return;
+  }
+  if (!leafletMap){
+    leafletMap = L.map(el, { scrollWheelZoom: true }).setView([28, 8], 2);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap'
+    }).addTo(leafletMap);
+    leafletLayer = L.layerGroup().addTo(leafletMap);
+  } else {
+    leafletLayer.clearLayers();
+  }
+
+  // Grouper les vœux filtrés par coordonnée arrondie
+  var groups = {};
+  var mappedCount = 0;
+  current.forEach(function(d){
+    var loc = getLoc(d);
+    if (!loc) return;
+    mappedCount++;
+    var gk = loc.lat.toFixed(3) + "," + loc.lon.toFixed(3);
+    if (!groups[gk]) groups[gk] = { lat: loc.lat, lon: loc.lon, label: loc.label, items: [] };
+    groups[gk].items.push(d);
+  });
+
+  var bounds = [];
+  Object.keys(groups).forEach(function(gk){
+    var g = groups[gk];
+    bounds.push([g.lat, g.lon]);
+    var anyFav = g.items.some(function(d){ return fav.has(d.id); });
+    var anyOk = profile.rank != null && g.items.some(function(d){ return d.latest && d.latest.rang_max != null && profile.rank <= d.latest.rang_max; });
+    var anyBad = profile.rank != null && g.items.some(function(d){ return d.latest && d.latest.rang_max != null && profile.rank > d.latest.rang_max; });
+    var color = anyFav ? "#b47600" : (anyOk ? "#0f6e3f" : (anyBad ? "#a63232" : "#0a6a65"));
+    var r = Math.min(14, 6 + g.items.length * 1.4);
+    var m = L.circleMarker([g.lat, g.lon], {
+      radius: r,
+      color: "#ffffff",
+      weight: 2,
+      fillColor: color,
+      fillOpacity: 0.9
+    }).addTo(leafletLayer);
+
+    var pop = '<div class="map-popup"><b>' + esc(g.label) + ' (' + g.items.length + ')</b><ul>';
+    g.items.slice(0, 12).forEach(function(d){
+      var rd = d.latest && d.latest.rang_max != null ? rankDiffInfo(d.latest.rang_max, profile.rank) : null;
+      var meta = [d.pl != null ? d.pl + " pl." : "", d.latest && d.latest.rang_max != null ? "rang max " + d.latest.rang_max : "", rd ? rd.short : ""].filter(Boolean).join(" · ");
+      pop += '<li><button type="button" data-map-open="' + d.id + '">' + esc(d.t) + '</button>' + (meta ? '<small>' + esc(meta) + '</small>' : '') + '</li>';
+    });
+    if (g.items.length > 12) pop += '<li><small>+ ' + (g.items.length - 12) + ' autres vœux…</small></li>';
+    pop += '</ul></div>';
+    m.bindPopup(pop);
+  });
+
+  if (subEl){
+    subEl.textContent = mappedCount + " vœu" + (mappedCount > 1 ? "x" : "") + " sur " + Object.keys(groups).length + " destination" + (Object.keys(groups).length > 1 ? "s" : "") + (profile.rank != null ? " · vert = dans vos rangs, rouge = hors rang, or = sélection" : " · or = sélection, pétrole = autre");
+  }
+
+  setTimeout(function(){
+    leafletMap.invalidateSize();
+    if (bounds.length === 1) leafletMap.setView(bounds[0], 6);
+    else if (bounds.length > 1) leafletMap.fitBounds(bounds, { padding: [36, 36], maxZoom: 7 });
+  }, 60);
+}
+
+var lastModalFocus = null;
 function openModal(id){
-  document.getElementById(id).hidden = false;
+  var m = document.getElementById(id);
+  if (!m) return;
+  lastModalFocus = document.activeElement;
+  m.hidden = false;
   if (id === "profileModal") renderProfileModal();
   if (id === "compareModal") renderCompareModal();
+  if (id === "mapModal") renderGlobalMap();
+  var focusables = m.querySelectorAll('button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])');
+  if (focusables.length){
+    setTimeout(function(){ focusables[0].focus(); }, 20);
+  }
 }
 function closeModal(id){
-  document.getElementById(id).hidden = true;
+  var m = document.getElementById(id);
+  if (!m || m.hidden) return;
+  m.hidden = true;
+  if (lastModalFocus && typeof lastModalFocus.focus === "function"){
+    try { lastModalFocus.focus(); } catch(e){}
+  }
+  lastModalFocus = null;
 }
 function openProfileModal(){ openModal("profileModal"); }
 
@@ -907,8 +1098,10 @@ function exportJSON(){
     version: 1,
     exported_at: new Date().toISOString(),
     name: profile.name,
+    level: profile.level,
     rank: profile.rank,
     order: profile.order,
+    hidden: profile.hidden,
     notes: profile.notes,
     compare: profile.compare,
     filters_url: location.search
@@ -1044,11 +1237,18 @@ function resetAll(){
 }
 document.getElementById("reset").addEventListener("click", resetAll);
 document.getElementById("favFilter").addEventListener("click", function(){ state.onlyFav = !state.onlyFav; render(); });
+document.getElementById("hiddenFilter").addEventListener("click", function(){ state.showHidden = !state.showHidden; render(); });
+document.getElementById("cmpDiffOnly").addEventListener("change", renderCompareModal);
 document.getElementById("copyFav").addEventListener("click", function(){ copy(favText(), "Sélection copiée"); });
 document.getElementById("copyLink").addEventListener("click", function(){ syncUrl(); copy(location.href, "Lien filtré copié"); });
 document.getElementById("copyClose").addEventListener("click", function(){ document.getElementById("copybox").classList.remove("show"); });
 document.getElementById("openProfile").addEventListener("click", openProfileModal);
 document.getElementById("openCompare").addEventListener("click", function(){ openModal("compareModal"); });
+document.getElementById("openMap").addEventListener("click", function(){ openModal("mapModal"); });
+document.getElementById("globalMap").addEventListener("click", function(e){
+  var b = e.target.closest("[data-map-open]");
+  if (b){ closeModal("mapModal"); select(+b.dataset.mapOpen); }
+});
 document.getElementById("cmpLoadTop").addEventListener("click", function(){
   profile.compare = profile.order.slice(0, MAX_CMP);
   saveProfile();
@@ -1081,17 +1281,26 @@ function markOnboarded(){
 document.getElementById("welcomeForm").addEventListener("submit", function(e){
   e.preventDefault();
   var nm = document.getElementById("welcomeNameInput").value.trim().slice(0, 60);
+  var lvlEl = document.getElementById("welcomeLevelInput");
+  var lvl = lvlEl ? lvlEl.value : "";
   var val = parseInt(document.getElementById("welcomeRankInput").value, 10);
   var changed = false;
   if (nm){ profile.name = nm; changed = true; }
+  if (["1A","2A","2B","2C"].indexOf(lvl) >= 0){
+    profile.level = lvl;
+    state.sel.aff.clear();
+    state.sel.aff.add(lvl);
+    changed = true;
+  }
   if (!isNaN(val) && val > 0){ profile.rank = val; changed = true; }
   if (changed){
     saveProfile();
     computeAllVals();
     render();
     renderDetail();
-    var msg = nm ? "Bienvenue " + nm + " !" : "Rang enregistré : #" + val;
-    if (nm && !isNaN(val) && val > 0) msg += " · Rang #" + val;
+    var msg = nm ? "Bienvenue " + nm + " !" : "Profil enregistré";
+    if (lvl) msg += " · " + lvl;
+    if (!isNaN(val) && val > 0) msg += " · Rang #" + val;
     toast(msg);
   }
   markOnboarded();
@@ -1128,10 +1337,60 @@ document.getElementById("profileBody").addEventListener("click", function(e){
 document.getElementById("profileBody").addEventListener("input", function(e){
   var ta = e.target;
   if (ta.dataset && ta.dataset.prefNote){
-    profile.notes[+ta.dataset.prefNote] = ta.value;
-    saveProfile();
-    renderList();
+    var nid = +ta.dataset.prefNote;
+    var val = ta.value;
+    if (val.trim()) profile.notes[nid] = val;
+    else delete profile.notes[nid];
+    saveProfileDebounced();
+    syncNotePill(nid);
   }
+});
+
+/* Drag & Drop natif pour réordonner les vœux dans la modale Profil */
+var dragId = null;
+var profBody = document.getElementById("profileBody");
+profBody.addEventListener("dragstart", function(e){
+  var li = e.target.closest(".pref-item");
+  if (!li) return;
+  dragId = +li.dataset.pref;
+  li.classList.add("dragging");
+  try { e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", String(dragId)); } catch(err){}
+});
+profBody.addEventListener("dragover", function(e){
+  if (dragId == null) return;
+  var li = e.target.closest(".pref-item");
+  if (!li || +li.dataset.pref === dragId) return;
+  e.preventDefault();
+  profBody.querySelectorAll(".drag-over").forEach(function(el){ el.classList.remove("drag-over"); });
+  li.classList.add("drag-over");
+});
+profBody.addEventListener("dragleave", function(e){
+  var li = e.target.closest(".pref-item");
+  if (li && !li.contains(e.relatedTarget)) li.classList.remove("drag-over");
+});
+profBody.addEventListener("drop", function(e){
+  if (dragId == null) return;
+  var li = e.target.closest(".pref-item");
+  if (!li) return;
+  e.preventDefault();
+  var targetId = +li.dataset.pref;
+  if (targetId !== dragId){
+    var fromIdx = profile.order.indexOf(dragId);
+    var toIdx = profile.order.indexOf(targetId);
+    if (fromIdx >= 0 && toIdx >= 0){
+      var moved = profile.order.splice(fromIdx, 1)[0];
+      profile.order.splice(toIdx, 0, moved);
+      saveProfile();
+      render();
+      renderProfileModal();
+      toast("Ordre mis à jour");
+    }
+  }
+  dragId = null;
+});
+profBody.addEventListener("dragend", function(){
+  dragId = null;
+  profBody.querySelectorAll(".dragging,.drag-over").forEach(function(el){ el.classList.remove("dragging", "drag-over"); });
 });
 
 document.getElementById("compareBody").addEventListener("click", function(e){
@@ -1146,13 +1405,46 @@ document.getElementById("importFile").addEventListener("change", function(e){
   reader.onload = function(){
     try {
       var data = JSON.parse(String(reader.result));
-      if (!data || typeof data !== "object") throw new Error("Format invalide");
-      if (typeof data.name === "string") profile.name = data.name.trim().slice(0, 60);
+      if (!data || typeof data !== "object" || Array.isArray(data)) throw new Error("Format invalide");
+      profile.name = typeof data.name === "string" ? data.name.trim().slice(0, 60) : "";
+      if (["1A","2A","2B","2C"].indexOf(data.level) >= 0) profile.level = data.level;
       var r = parseInt(data.rank, 10);
-      profile.rank = (!isNaN(r) && r > 0) ? r : null;
-      if (Array.isArray(data.order)) profile.order = data.order.map(Number).filter(function(id){ return !!BY[id]; });
-      if (data.notes && typeof data.notes === "object") profile.notes = data.notes;
-      if (Array.isArray(data.compare)) profile.compare = data.compare.map(Number).filter(function(id){ return !!BY[id]; }).slice(0, MAX_CMP);
+      profile.rank = (!isNaN(r) && r > 0 && r <= 10000) ? r : null;
+      if (Array.isArray(data.order)){
+        var seenO = new Set();
+        profile.order = data.order.map(Number).filter(function(id){
+          if (!BY[id] || seenO.has(id)) return false;
+          seenO.add(id);
+          return true;
+        });
+      }
+      if (Array.isArray(data.hidden)){
+        var seenH = new Set();
+        profile.hidden = data.hidden.map(Number).filter(function(id){
+          if (!BY[id] || seenH.has(id)) return false;
+          seenH.add(id);
+          return true;
+        });
+      }
+      if (data.notes && typeof data.notes === "object" && !Array.isArray(data.notes)){
+        var cleanNotes = {};
+        Object.keys(data.notes).forEach(function(k){
+          var id = Number(k);
+          var v = data.notes[k];
+          if (BY[id] && typeof v === "string" && v.trim()){
+            cleanNotes[id] = v.slice(0, 2000);
+          }
+        });
+        profile.notes = cleanNotes;
+      }
+      if (Array.isArray(data.compare)){
+        var seenC = new Set();
+        profile.compare = data.compare.map(Number).filter(function(id){
+          if (!BY[id] || seenC.has(id)) return false;
+          seenC.add(id);
+          return true;
+        }).slice(0, MAX_CMP);
+      }
       saveProfile();
       computeAllVals();
       render();
@@ -1177,6 +1469,29 @@ document.getElementById("chips").addEventListener("click", function(e){
   render();
 });
 document.getElementById("list").addEventListener("click", function(e){
+  if (e.target.closest("[data-adopt-shared]")){
+    if (state.sharedSel){
+      state.sharedSel.forEach(function(id){
+        if (profile.order.indexOf(id) < 0 && BY[id]) profile.order.push(id);
+      });
+      saveProfile();
+      state.sharedSel = null;
+      state.onlyFav = true;
+      render();
+      toast("Sélection partagée ajoutée à vos favoris");
+    }
+    return;
+  }
+  if (e.target.closest("[data-clear-shared]")){
+    state.sharedSel = null;
+    try {
+      var u = new URL(location.href);
+      u.searchParams.delete("sel");
+      history.replaceState(null, "", u.pathname + u.search + u.hash);
+    } catch(err){}
+    render();
+    return;
+  }
   var s = e.target.closest("[data-star]"); if (s){ toggleFav(+s.dataset.star); return; }
   var c = e.target.closest("[data-cmp]"); if (c){ toggleCompare(+c.dataset.cmp); return; }
   var r = e.target.closest("[data-id]"); if (r){ select(+r.dataset.id); return; }
@@ -1204,6 +1519,20 @@ document.getElementById("detail").addEventListener("click", function(e){
     renderDetail();
     toast("Note effacée");
   }
+  else if (b.dataset.hide){
+    var hid = +b.dataset.hide;
+    var hIdx = profile.hidden.indexOf(hid);
+    if (hIdx >= 0){
+      profile.hidden.splice(hIdx, 1);
+      toast("Vœu réaffiché");
+    } else {
+      profile.hidden.push(hid);
+      toast("Vœu masqué (retrouvable via « Afficher les masqués »)");
+    }
+    saveProfile();
+    render();
+    renderDetail();
+  }
   else if (b.dataset.copy){ copy(ficheText(BY[+b.dataset.copy]), "Fiche copiée"); }
   else if (b.dataset.step){ step(+b.dataset.step); }
   else if (b.hasAttribute("data-open-profile")){ openProfileModal(); }
@@ -1216,8 +1545,8 @@ document.getElementById("detail").addEventListener("input", function(e){
     var val = ta.value;
     if (val.trim()) profile.notes[nid] = val;
     else delete profile.notes[nid];
-    saveProfile();
-    renderList();
+    saveProfileDebounced();
+    syncNotePill(nid);
     var tbtn = document.querySelector('#detail [data-note-toggle="' + nid + '"]');
     if (tbtn){
       var has = !!val.trim();
@@ -1271,6 +1600,21 @@ if (edgeToggle){
   });
 }
 document.addEventListener("keydown", function(e){
+  var openM = document.querySelector(".modal:not([hidden])");
+  if (openM && e.key === "Tab"){
+    var focusables = Array.prototype.slice.call(openM.querySelectorAll('button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'));
+    if (focusables.length){
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first){
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last){
+        e.preventDefault();
+        first.focus();
+      }
+    }
+    return;
+  }
   var tag = (e.target.tagName || "").toLowerCase();
   if (e.key === "Escape"){
     document.getElementById("copybox").classList.remove("show");
@@ -1279,6 +1623,7 @@ document.addEventListener("keydown", function(e){
     closeModal("welcomeModal");
     closeModal("profileModal");
     closeModal("compareModal");
+    closeModal("mapModal");
     if (!wide.matches) openSheet(false);
     document.getElementById("scrim").classList.remove("on");
     return;
@@ -1301,11 +1646,18 @@ else renderDetail();
 // Première visite : inviter l'utilisateur à renseigner son classement
 var alreadyOnboarded = false;
 try { alreadyOnboarded = localStorage.getItem(ONBOARD_KEY) === "1"; } catch(e){}
-if (!alreadyOnboarded && profile.rank == null && !profile.name){
+if (!alreadyOnboarded && profile.rank == null && !profile.name && !state.sharedSel){
   openModal("welcomeModal");
   setTimeout(function(){
     var inp = document.getElementById("welcomeNameInput");
     if (inp) inp.focus();
   }, 50);
+}
+
+// Mode hors-ligne (PWA Service Worker)
+if ("serviceWorker" in navigator && (location.protocol === "http:" || location.protocol === "https:")){
+  window.addEventListener("load", function(){
+    navigator.serviceWorker.register("./sw.js").catch(function(){});
+  });
 }
 }

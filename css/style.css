@@ -266,12 +266,8 @@ table.cmp-tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:600
   .pref-acts{flex-direction:row;width:100%;justify-content:space-between}
 }
 
-/* Photos d'établissements */
+/* Photos d'établissements (miniatures liste & comparateur) */
 .r-thumb{flex:none;width:54px;height:54px;border-radius:7px;object-fit:cover;border:1px solid var(--line);background:var(--paper);align-self:center;margin-left:10px}
-.d-hero{margin:0 0 16px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
-.d-hero img{display:block;width:100%;max-height:240px;object-fit:cover}
-.d-hero figcaption{padding:5px 10px;font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);background:var(--surface)}
-.d-hero figcaption a{color:var(--muted)}
 .cmp-thumb{display:block;width:100%;height:96px;object-fit:cover;border-radius:6px;border:1px solid var(--line);margin-bottom:6px;background:var(--surface)}
 
 /* Animation de transition clair / sombre */
@@ -295,16 +291,12 @@ html.theme-anim .modal-card,
 html.theme-anim .prof-box,
 html.theme-anim .pref-item,
 html.theme-anim .pref-note,
-html.theme-anim .d-hero,
-html.theme-anim .d-hero figcaption,
 html.theme-anim .facts,
 html.theme-anim .hist-tbl th,
 html.theme-anim .cmp-tbl th,
 html.theme-anim .cmp-tbl td{
   transition:background-color .38s ease,color .38s ease,border-color .38s ease,box-shadow .38s ease;
 }
-#themeToggle svg{transition:transform .42s cubic-bezier(.34,1.56,.64,1),opacity .25s ease}
-#themeToggle.spin svg{transform:rotate(180deg) scale(1.12)}
 
 /* Révélation circulaire via View Transitions API (si supportée) */
 ::view-transition-old(root),
@@ -314,26 +306,21 @@ html.theme-anim .cmp-tbl td{
 
 @media (prefers-reduced-motion: reduce){
   html.theme-anim,
-  html.theme-anim *,
-  #themeToggle svg{transition:none !important}
-  #themeToggle.spin svg{transform:none}
+  html.theme-anim *{transition:none !important}
 }
 
-/* Aperçu carte + petite photo/logo établissement */
-.media-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:10px;margin:0 0 14px}
+/* Aperçu carte + photo cliquable du lieu */
+.media-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:10px;margin:0 0 14px}
 .media-grid.single{grid-template-columns:1fr}
-.map-card,.school-card{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.map-card{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
 .map-frame{width:100%;height:190px;border:0;display:block;background:var(--paper)}
-.school-logo-wrap{flex:1;min-height:190px;display:flex;align-items:center;justify-content:center;padding:14px;background:#ffffff}
-.school-logo{max-width:100%;max-height:155px;width:auto;height:auto;object-fit:contain;display:block}
-.map-card figcaption,.school-card figcaption{padding:5px 10px;font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);background:var(--surface)}
-.map-card figcaption a,.school-card figcaption a{color:var(--muted)}
+.map-card figcaption{padding:5px 10px;font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);background:var(--surface)}
+.map-card figcaption a{color:var(--muted)}
 .r-thumb.logo-mode{object-fit:contain;background:#ffffff;padding:4px}
 .cmp-thumb.logo-mode{object-fit:contain;background:#ffffff;padding:6px;height:74px}
 
 @media (max-width:640px){
   .media-grid{grid-template-columns:1fr}
-  .school-logo-wrap{min-height:120px}
 }
 
 /* Photo cliquable du lieu dans la fiche */
@@ -343,15 +330,6 @@ html.theme-anim .cmp-tbl td{
 .place-link:hover .place-photo{transform:scale(1.03)}
 .place-card figcaption{padding:5px 10px;font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);background:var(--surface)}
 .place-card figcaption a{color:var(--muted)}
-.media-grid.trio{grid-template-columns:1.15fr 1fr .55fr}
-@media (max-width:900px){
-  .media-grid.trio{grid-template-columns:1fr 1fr}
-  .media-grid.trio .school-card{grid-column:1 / -1}
-  .media-grid.trio .school-logo-wrap{min-height:92px}
-}
-@media (max-width:640px){
-  .media-grid.trio{grid-template-columns:1fr}
-}
 @media (prefers-reduced-motion: reduce){
   .place-photo{transition:none}
   .place-link:hover .place-photo{transform:none}
@@ -513,4 +491,36 @@ mark.hl{background:var(--star-soft);color:var(--ink);border-radius:3px;padding:0
 .btn.note-on{background:var(--star-soft);border-color:var(--star);color:var(--ink)}
 @media (max-width:760px){
   .d-note-box textarea{font-size:16px}
+}
+
+/* Drag & Drop dans le classement du profil */
+.pref-item[draggable="true"]{cursor:grab;transition:transform .12s ease,opacity .15s ease,border-color .15s ease}
+.pref-item.dragging{opacity:.45;cursor:grabbing}
+.pref-item.drag-over{border-color:var(--accent);box-shadow:0 -2px 0 var(--accent)}
+.pref-drag{flex:none;color:var(--muted);font-size:15px;line-height:30px;padding:0 2px;user-select:none;cursor:grab}
+.pref-item:hover .pref-drag{color:var(--accent)}
+
+/* Vue Carte globale (Leaflet) */
+.global-map{width:100%;height:70vh;min-height:380px;background:var(--paper)}
+.map-popup{font:13.5px/1.4 var(--f-body);color:#14211f;max-width:260px}
+.map-popup b{display:block;font-size:13.5px;margin-bottom:4px}
+.map-popup ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px}
+.map-popup li button{border:0;background:none;padding:0;text-align:left;color:#0a6a65;cursor:pointer;font-weight:500;text-decoration:underline;text-underline-offset:2px}
+.map-popup li small{display:block;color:#586865;font-size:11.5px}
+@media (max-width:760px){
+  .global-map{height:76dvh;min-height:320px}
+}
+
+/* Badges tension (non complet), masquage & diff comparateur */
+.tension-pill{display:inline-flex;align-items:center;gap:4px;border-radius:5px;padding:0 6px;font:500 11px/1.5 var(--f-mono);border:1px solid var(--ok);background:var(--ok-soft);color:var(--ok)}
+.hidden-filter{width:100%;justify-content:space-between;margin-bottom:6px;font-size:13px;color:var(--muted)}
+.hidden-filter.on{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+.btn.hide-on{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.item.is-hidden{opacity:.62}
+.field-row select{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:8px 10px;font:500 14.5px var(--f-body);color:var(--ink)}
+.cmp-diff-toggle{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.cmp-diff-toggle input{accent-color:var(--accent)}
+.shared-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 12px 0;padding:8px 12px;border:1px solid var(--accent);background:var(--accent-soft);border-radius:8px;font-size:13px}
+@media (max-width:760px){
+  .field-row select{font-size:16px}
 }
