@@ -6,10 +6,10 @@
     "level": "city"
   },
   "Agro - ParisTech|Campus AGRO sur le plateau de Saclay ou Centre de Nancy|France": {
-    "lat": 46.0,
-    "lon": 2.0,
-    "label": "France",
-    "level": "country"
+    "lat": 48.7131,
+    "lon": 2.2016,
+    "label": "Palaiseau (Paris-Saclay), France",
+    "level": "city"
   },
   "Budapest University of Technology and Economics|Budapest|Hongrie": {
     "lat": 47.4984,
@@ -180,10 +180,10 @@
     "level": "city"
   },
   "Georgia Tech Lorraine et Atlanta|Metz et Atlanta|États-Unis": {
-    "lat": 39.76,
-    "lon": -98.5,
-    "label": "États-Unis",
-    "level": "country"
+    "lat": 33.7756,
+    "lon": -84.3963,
+    "label": "Atlanta, États-Unis",
+    "level": "city"
   },
   "Hochschule Mannheim|Mannheim|Allemagne": {
     "lat": 49.4891,
@@ -192,10 +192,10 @@
     "level": "city"
   },
   "IAE Aix en Provence||France": {
-    "lat": 46.0,
-    "lon": 2.0,
-    "label": "France",
-    "level": "country"
+    "lat": 43.5297,
+    "lon": 5.4474,
+    "label": "Aix-en-Provence, France",
+    "level": "city"
   },
   "IFP School|PARIS|France": {
     "lat": 48.8534,
@@ -204,10 +204,10 @@
     "level": "city"
   },
   "INSTN (Saclay, Cadarache, Cherbourg)|Cadarache (Saint-Paul-les-Durance) Saclay (Gif-sur-Yvette)|France": {
-    "lat": 46.0,
-    "lon": 2.0,
-    "label": "France",
-    "level": "country"
+    "lat": 48.7244,
+    "lon": 2.1489,
+    "label": "Saclay, France",
+    "level": "city"
   },
   "Imperial College|Londres|Royaume-Uni": {
     "lat": 51.5085,
@@ -216,16 +216,16 @@
     "level": "city"
   },
   "Institut de Chalon-sur-Saône||France": {
-    "lat": 46.0,
-    "lon": 2.0,
-    "label": "France",
-    "level": "country"
+    "lat": 46.7806,
+    "lon": 4.8539,
+    "label": "Chalon-sur-Saône, France",
+    "level": "city"
   },
   "Institut de Chambéry||France": {
-    "lat": 46.0,
-    "lon": 2.0,
-    "label": "France",
-    "level": "country"
+    "lat": 45.5646,
+    "lon": 5.9178,
+    "label": "Chambéry, France",
+    "level": "city"
   },
   "Institut de technologie de Harbin|Harbin|Chine": {
     "lat": 45.75,
@@ -450,9 +450,9 @@
     "level": "city"
   },
   "Université Fédérale de Itajuba|Recife|Brésil": {
-    "lat": -8.0539,
-    "lon": -34.8811,
-    "label": "Recife, Brésil",
+    "lat": -22.4256,
+    "lon": -45.4528,
+    "label": "Itajubá, Brésil",
     "level": "city"
   },
   "Université Fédérale de Para|Belém|Brésil": {
@@ -474,9 +474,9 @@
     "level": "city"
   },
   "Université Ibero-americana|Mexico|Mexique": {
-    "lat": 23.0,
-    "lon": -102.0,
-    "label": "Mexique, Mexique",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "label": "Mexico, Mexique",
     "level": "city"
   },
   "Université Libre de Colombie|Bogota|Colombie": {
@@ -600,10 +600,10 @@
     "level": "city"
   },
   "Université de Heriot-Watt, site Orcades|îles Orcades|Royaume-Uni": {
-    "lat": 54.7584,
-    "lon": -2.6953,
-    "label": "Royaume-Uni",
-    "level": "country"
+    "lat": 58.9809,
+    "lon": -2.9605,
+    "label": "Kirkwall (Îles Orcades), Royaume-Uni",
+    "level": "city"
   },
   "Université de Heriot-Watt|Edimbourg|Royaume-Uni": {
     "lat": 55.9521,
@@ -612,8 +612,8 @@
     "level": "city"
   },
   "Université de Lancaster|Lancaster|Royaume-Uni": {
-    "lat": 34.698,
-    "lon": -118.1367,
+    "lat": 54.047,
+    "lon": -2.801,
     "label": "Lancaster, Royaume-Uni",
     "level": "city"
   },

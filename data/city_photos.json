@@ -1,18 +1,328 @@
 {
-  "(TEC) Instituto Tecnologico y de Estudios Superiores de Monterrey|Guadalajara|Mexique": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Zapopan_Guadalajara_Mexico_2.jpg/960px-Zapopan_Guadalajara_Mexico_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Guadalajara (Mexique)",
-    "wiki": "https://fr.wikipedia.org/wiki/Guadalajara_(Mexique)"
+  "Hochschule Mannheim|Mannheim|Allemagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Mannheim.jpg/330px-Mannheim.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Mannheim",
+    "wiki": "https://fr.wikipedia.org/wiki/Mannheim"
+  },
+  "Institut de technologie de Karlsruhe|Karlsruhe|Allemagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Aerial_image_of_the_Karlsruhe_Schlossgarten_%28view_from_the_south%29.jpg/330px-Aerial_image_of_the_Karlsruhe_Schlossgarten_%28view_from_the_south%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Karlsruhe",
+    "wiki": "https://fr.wikipedia.org/wiki/Karlsruhe"
+  },
+  "Université RWTH Aachen University|Aix la Chapelle|Allemagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aachen_aerial_view_10-2017_img2.jpg/330px-Aachen_aerial_view_10-2017_img2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Aix-la-Chapelle",
+    "wiki": "https://fr.wikipedia.org/wiki/Aix-la-Chapelle"
+  },
+  "Université technique de Dresde|Dresde|Allemagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Dresden_Montage_%282016%29.png/330px-Dresden_Montage_%282016%29.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Dresde",
+    "wiki": "https://fr.wikipedia.org/wiki/Dresde"
+  },
+  "Instituto Tecnologico de Buenos Aires|Buenos Aires|Argentine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bandera_de_la_Ciudad_de_Buenos_Aires.svg/langfr-330px-Bandera_de_la_Ciudad_de_Buenos_Aires.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Buenos Aires",
+    "wiki": "https://fr.wikipedia.org/wiki/Buenos_Aires"
+  },
+  "Université Austral|Pilar (à environ 50km au nord-ouest du centre de Buenos Aires)|Argentine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bandera_de_la_Ciudad_de_Buenos_Aires.svg/langfr-330px-Bandera_de_la_Ciudad_de_Buenos_Aires.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Buenos Aires",
+    "wiki": "https://fr.wikipedia.org/wiki/Buenos_Aires"
+  },
+  "Université Nationale de Cordoba|Cordoba|Argentine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bandera_de_la_Ciudad_de_C%C3%B3rdoba.svg/langfr-330px-Bandera_de_la_Ciudad_de_C%C3%B3rdoba.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Córdoba (Argentine)",
+    "wiki": "https://fr.wikipedia.org/wiki/C%C3%B3rdoba_(Argentine)"
+  },
+  "Université Nationale de Cuyo|Mendoza|Argentine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mendoza_Ciudad.jpg/330px-Mendoza_Ciudad.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Mendoza (Argentine)",
+    "wiki": "https://fr.wikipedia.org/wiki/Mendoza_(Argentine)"
+  },
+  "Université Nationale du Littoral|Santa Fé|Argentine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Casa_de_Gobierno_de_Santa_Fe.jpg/960px-Casa_de_Gobierno_de_Santa_Fe.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Santa Fe (Argentine)",
+    "wiki": "https://fr.wikipedia.org/wiki/Santa_Fe_(Argentine)"
+  },
+  "Queensland University of Technology|Brisbane (St Lucia)|Australie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flag_of_Brisbane.svg/langfr-330px-Flag_of_Brisbane.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Brisbane",
+    "wiki": "https://fr.wikipedia.org/wiki/Brisbane"
+  },
+  "Université de Melbourne|Melbourne|Australie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Melbourne_montage_6.jpg/330px-Melbourne_montage_6.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Melbourne",
+    "wiki": "https://fr.wikipedia.org/wiki/Melbourne"
+  },
+  "Université de New South Wales|Sydney|Australie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sydney_six_frame_montage.jpg/330px-Sydney_six_frame_montage.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Sydney",
+    "wiki": "https://fr.wikipedia.org/wiki/Sydney"
+  },
+  "Université de Queensland|Brisbane (St Lucia)|Australie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flag_of_Brisbane.svg/langfr-330px-Flag_of_Brisbane.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Brisbane",
+    "wiki": "https://fr.wikipedia.org/wiki/Brisbane"
+  },
+  "Institut militaire d'ingénierie|Rio de Janeiro|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bandeira_da_cidade_do_Rio_de_Janeiro.svg/langfr-330px-Bandeira_da_cidade_do_Rio_de_Janeiro.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Rio de Janeiro",
+    "wiki": "https://fr.wikipedia.org/wiki/Rio_de_Janeiro"
+  },
+  "UNESP Sao Paulo|Guaratinguetá|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bandeira_Guaratingueta_SaoPaulo_Brasil_2.svg/langfr-330px-Bandeira_Guaratingueta_SaoPaulo_Brasil_2.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Guaratinguetá",
+    "wiki": "https://fr.wikipedia.org/wiki/Guaratinguet%C3%A1"
+  },
+  "UNICAMP|Campinas|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Campinas_city_flag.svg/langfr-330px-Campinas_city_flag.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Campinas",
+    "wiki": "https://fr.wikipedia.org/wiki/Campinas"
+  },
+  "Universidade Estácio Belém|Belém (Etat de Para)|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Bandeira_de_Bel%C3%A9m.svg/langfr-330px-Bandeira_de_Bel%C3%A9m.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Belém",
+    "wiki": "https://fr.wikipedia.org/wiki/Bel%C3%A9m"
+  },
+  "Universidade Federal de Minas Gerais|Belo Horizonte|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bandeira_de_Belo_Horizonte.svg/langfr-330px-Bandeira_de_Belo_Horizonte.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Belo Horizonte",
+    "wiki": "https://fr.wikipedia.org/wiki/Belo_Horizonte"
+  },
+  "Université de Brasilia|Brasilia|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bandeira_do_Distrito_Federal_%28Brasil%29.svg/langfr-330px-Bandeira_do_Distrito_Federal_%28Brasil%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Brasilia",
+    "wiki": "https://fr.wikipedia.org/wiki/Brasilia"
+  },
+  "Université de Sao Paulo|Sao Paulo|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bandeira_da_cidade_de_S%C3%A3o_Paulo.svg/langfr-330px-Bandeira_da_cidade_de_S%C3%A3o_Paulo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "São Paulo",
+    "wiki": "https://fr.wikipedia.org/wiki/S%C3%A3o_Paulo"
+  },
+  "Université Estaduale d'Amazonie|Manaus|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bandeira_de_Manaus.svg/langfr-330px-Bandeira_de_Manaus.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Manaus",
+    "wiki": "https://fr.wikipedia.org/wiki/Manaus"
+  },
+  "Université Fédérale de Bahia|Salvador de Bahia|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bandeira_de_Salvador.svg/langfr-330px-Bandeira_de_Salvador.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Salvador (Bahia)",
+    "wiki": "https://fr.wikipedia.org/wiki/Salvador_(Bahia)"
+  },
+  "Université Fédérale de Ceara|Fortaleza|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bandeira_de_Fortaleza.svg/langfr-330px-Bandeira_de_Fortaleza.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Fortaleza",
+    "wiki": "https://fr.wikipedia.org/wiki/Fortaleza"
+  },
+  "Université Fédérale de Espirito Santo|Vitoria|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bandeira_de_Vit%C3%B3ria.svg/langfr-330px-Bandeira_de_Vit%C3%B3ria.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Vitória (Espírito Santo)",
+    "wiki": "https://fr.wikipedia.org/wiki/Vit%C3%B3ria_(Esp%C3%ADrito_Santo)"
+  },
+  "Université Fédérale de Itajuba|Recife|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bandeira_de_Recife.svg/langfr-330px-Bandeira_de_Recife.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Recife",
+    "wiki": "https://fr.wikipedia.org/wiki/Recife"
+  },
+  "Université Fédérale de Para|Belém|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Bandeira_de_Bel%C3%A9m.svg/langfr-330px-Bandeira_de_Bel%C3%A9m.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Belém",
+    "wiki": "https://fr.wikipedia.org/wiki/Bel%C3%A9m"
+  },
+  "Université Fédérale de Pernambuco|Recife|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bandeira_de_Recife.svg/langfr-330px-Bandeira_de_Recife.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Recife",
+    "wiki": "https://fr.wikipedia.org/wiki/Recife"
+  },
+  "Université Fédérale de Rio de Janeiro|Rio de Janeiro|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bandeira_da_cidade_do_Rio_de_Janeiro.svg/langfr-330px-Bandeira_da_cidade_do_Rio_de_Janeiro.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Rio de Janeiro",
+    "wiki": "https://fr.wikipedia.org/wiki/Rio_de_Janeiro"
+  },
+  "Université Fédérale Rio Grande do Norte|Natal|Brésil": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bandeira_de_Natal.svg/langfr-330px-Bandeira_de_Natal.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Natal (Brésil)",
+    "wiki": "https://fr.wikipedia.org/wiki/Natal_(Br%C3%A9sil)"
+  },
+  "Ecole de Technologie Supérieure Montréal|Montreal|Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Flag_of_Montreal.svg/langfr-330px-Flag_of_Montreal.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Montréal",
+    "wiki": "https://fr.wikipedia.org/wiki/Montr%C3%A9al"
+  },
+  "Ecole Polytechnique de Montréal|Montréal|Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Flag_of_Montreal.svg/langfr-330px-Flag_of_Montreal.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Montréal",
+    "wiki": "https://fr.wikipedia.org/wiki/Montr%C3%A9al"
+  },
+  "Université de Laval-Alérion|Québec|Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Quebec_City_Montage_2016.jpg/330px-Quebec_City_Montage_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Québec (ville)",
+    "wiki": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec_(ville)"
+  },
+  "Université de Sherbrooke|Sherbrooke|Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sherb.jpg/330px-Sherb.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Sherbrooke",
+    "wiki": "https://fr.wikipedia.org/wiki/Sherbrooke"
+  },
+  "Université de Toronto||Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg/330px-Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Toronto",
+    "wiki": "https://fr.wikipedia.org/wiki/Toronto"
+  },
+  "Université du Québec à Rimouski|Rimouski|Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Rimouski%2C_Quebec.jpg/330px-Rimouski%2C_Quebec.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Rimouski",
+    "wiki": "https://fr.wikipedia.org/wiki/Rimouski"
+  },
+  "Université du Québec à Rimouski, site Lévis|Lévi|Canada": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/L%C3%A9vis_Montage_2019.jpg/330px-L%C3%A9vis_Montage_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Lévis",
+    "wiki": "https://fr.wikipedia.org/wiki/L%C3%A9vis"
+  },
+  "Pontificia Universidad Católica de Valparaiso||Chili": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flag_of_Valparaiso%2C_Chile.svg/langfr-330px-Flag_of_Valparaiso%2C_Chile.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Valparaíso",
+    "wiki": "https://fr.wikipedia.org/wiki/Valpara%C3%ADso"
+  },
+  "Institut de technologie de Harbin|Harbin|Chine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Harbin_Montage.JPG/330px-Harbin_Montage.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Harbin",
+    "wiki": "https://fr.wikipedia.org/wiki/Harbin"
+  },
+  "Nanjing University of Aeronautics and Astronautics|Nankin - Nanjing|Chine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Nanjing_locator_map_in_Jiangsu.svg/langfr-330px-Nanjing_locator_map_in_Jiangsu.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Nankin",
+    "wiki": "https://fr.wikipedia.org/wiki/Nankin"
+  },
+  "Université Beihang||Chine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%A4%9C%E6%99%AF.jpg/330px-%E5%A4%A9%E5%AE%89%E9%97%A8%E5%A4%9C%E6%99%AF.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Pékin",
+    "wiki": "https://fr.wikipedia.org/wiki/P%C3%A9kin"
+  },
+  "Université de Chongqing|Chongqing|Chine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chongqing_in_China_%28%2Ball_claims_hatched%29.svg/langfr-330px-Chongqing_in_China_%28%2Ball_claims_hatched%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Chongqing",
+    "wiki": "https://fr.wikipedia.org/wiki/Chongqing"
+  },
+  "Université Shanghai JiaoTong|Shanghai|Chine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Shanghai_montage_1.jpg/330px-Shanghai_montage_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Shanghai",
+    "wiki": "https://fr.wikipedia.org/wiki/Shanghai"
+  },
+  "Université Tongji|Shanghai|Chine": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Shanghai_montage_1.jpg/330px-Shanghai_montage_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Shanghai",
+    "wiki": "https://fr.wikipedia.org/wiki/Shanghai"
+  },
+  "Université Xi'an Jiaotong|Xi'An|Chine": {
+    "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Xi%27an_montage.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "alt": "Xi'an",
+    "wiki": "https://fr.wikipedia.org/wiki/Xi'an"
+  },
+  "Ecole d'Ingénieurs d'Antioquia (EIA)|Medellin|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Medell%C3%ADn.svg/langfr-330px-Flag_of_Medell%C3%ADn.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Medellín",
+    "wiki": "https://fr.wikipedia.org/wiki/Medell%C3%ADn"
+  },
+  "Université Del Norte|Baranquilla|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Escudo_de_Barranquilla.svg/langfr-330px-Escudo_de_Barranquilla.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Barranquilla",
+    "wiki": "https://fr.wikipedia.org/wiki/Barranquilla"
+  },
+  "Université de Los Andes-UNIANDES|Bogota|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bogota",
+    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
+  },
+  "Université EAFIT|Medellin|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Medell%C3%ADn.svg/langfr-330px-Flag_of_Medell%C3%ADn.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Medellín",
+    "wiki": "https://fr.wikipedia.org/wiki/Medell%C3%ADn"
+  },
+  "Université El Bosque|Bogota|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bogota",
+    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
+  },
+  "Université Libre de Colombie|Bogota|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bogota",
+    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
+  },
+  "Université Nationale de Colombie|Bogota|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bogota",
+    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
+  },
+  "Université Pontificia Bolivariana Bucaramanga|Medellin|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Medell%C3%ADn.svg/langfr-330px-Flag_of_Medell%C3%ADn.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Medellín",
+    "wiki": "https://fr.wikipedia.org/wiki/Medell%C3%ADn"
+  },
+  "Université Pontificia Javeriana|Bogota|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bogota",
+    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
+  },
+  "Université technologique de Pereira|Pereira|Colombie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pereiraskyleview.png/330px-Pereiraskyleview.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Pereira (Colombie)",
+    "wiki": "https://fr.wikipedia.org/wiki/Pereira_(Colombie)"
+  },
+  "KAIST||Corée du Sud": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Daejeon_metropolitan.png/330px-Daejeon_metropolitan.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Daejeon",
+    "wiki": "https://fr.wikipedia.org/wiki/Daejeon"
+  },
+  "ESCOLA TÈCNICA SUPERIOR D'ENGINYERIA INDUSTRIAL DE BARCELONA||Espagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_Barcelona.svg/langfr-330px-Flag_of_Barcelona.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Barcelone",
+    "wiki": "https://fr.wikipedia.org/wiki/Barcelone"
+  },
+  "Université Carlos III|Madrid|Espagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bandera_de_la_ciudad_de_Madrid.svg/langfr-330px-Bandera_de_la_ciudad_de_Madrid.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Madrid",
+    "wiki": "https://fr.wikipedia.org/wiki/Madrid"
+  },
+  "Université de Valladolid/ETSII|Valladolid|Espagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ciudad_de_Valladolid%2C_desde_el_aire.jpg/330px-Ciudad_de_Valladolid%2C_desde_el_aire.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Valladolid",
+    "wiki": "https://fr.wikipedia.org/wiki/Valladolid"
+  },
+  "Université du Pays Basque/ETSI|Bilbao|Espagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Flag_of_Bilbao.svg/langfr-330px-Flag_of_Bilbao.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bilbao",
+    "wiki": "https://fr.wikipedia.org/wiki/Bilbao"
+  },
+  "Université Polytechnique de Madrid/ETSII|Madrid|Espagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bandera_de_la_ciudad_de_Madrid.svg/langfr-330px-Bandera_de_la_ciudad_de_Madrid.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Madrid",
+    "wiki": "https://fr.wikipedia.org/wiki/Madrid"
+  },
+  "Université polytechnique de Valence/ETSII|Valence|Espagne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flag_of_the_Land_of_Valencia_%28official%29.svg/langfr-330px-Flag_of_the_Land_of_Valencia_%28official%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Valence (Espagne)",
+    "wiki": "https://fr.wikipedia.org/wiki/Valence_(Espagne)"
+  },
+  "Georgia Tech Lorraine et Atlanta|Metz et Atlanta|États-Unis": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Atlanta_Skyline_from_Buckhead.jpg/330px-Atlanta_Skyline_from_Buckhead.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Atlanta",
+    "wiki": "https://fr.wikipedia.org/wiki/Atlanta"
+  },
+  "Universités américaines||États-Unis": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/USA_orthographic.svg/langfr-330px-USA_orthographic.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "États-Unis",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89tats-Unis"
+  },
+  "Université Texas A&M|College Station - Texas|États-Unis": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/TAMUcampus.jpg/330px-TAMUcampus.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "College Station",
+    "wiki": "https://fr.wikipedia.org/wiki/College_Station"
   },
   "Agro - ParisTech|Campus AGRO sur le plateau de Saclay ou Centre de Nancy|France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Entr%C3%A9e_Agro_Paris-Saclay.jpg/960px-Entr%C3%A9e_Agro_Paris-Saclay.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Campus Agro Paris-Saclay",
-    "wiki": "https://fr.wikipedia.org/wiki/Campus_Agro_Paris-Saclay"
-  },
-  "Budapest University of Technology and Economics|Budapest|Hongrie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fortepan_12830_R%C3%A1k%C3%B3czi_%C3%BAt_-_Ak%C3%A1cfa_utca_sarok._Ki%C3%A9gett_szovjet_BTR-152_p%C3%A1nc%C3%A9lozott_l%C3%B6v%C3%A9szsz%C3%A1ll%C3%ADt%C3%B3_j%C3%A1rm%C5%B1..jpg/960px-Fortepan_12830_R%C3%A1k%C3%B3czi_%C3%BAt_-_Ak%C3%A1cfa_utca_sarok._Ki%C3%A9gett_szovjet_BTR-152_p%C3%A1nc%C3%A9lozott_l%C3%B6v%C3%A9szsz%C3%A1ll%C3%ADt%C3%B3_j%C3%A1rm%C5%B1..jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Révolution hongroise de 1956",
-    "wiki": "https://fr.wikipedia.org/wiki/R%C3%A9volution_hongroise_de_1956"
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mairie_Saclay.JPG/330px-Mairie_Saclay.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Saclay",
+    "wiki": "https://fr.wikipedia.org/wiki/Saclay"
   },
   "Campus d'Aix-en-Provence||France": {
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG/330px-Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -35,9 +345,9 @@
     "wiki": "https://fr.wikipedia.org/wiki/Ch%C3%A2lons-en-Champagne"
   },
   "Campus de Cluny||France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cluny_-_B%C3%A2timents_abbatiaux_-_08.jpg/960px-Cluny_-_B%C3%A2timents_abbatiaux_-_08.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Abbaye de Cluny",
-    "wiki": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Cluny_-_Vue_depuis_la_Tour_des_Fromages_-_02.jpg/330px-Cluny_-_Vue_depuis_la_Tour_des_Fromages_-_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Cluny (Saône-et-Loire)",
+    "wiki": "https://fr.wikipedia.org/wiki/Cluny_(Sa%C3%B4ne-et-Loire)"
   },
   "Campus de Lille||France": {
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Lille_Collage.jpg/330px-Lille_Collage.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -54,180 +364,95 @@
     "alt": "Paris",
     "wiki": "https://fr.wikipedia.org/wiki/Paris"
   },
-  "Campus de Rabat|Sala Al Jadida, Salé|Maroc": {
-    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/8/81/Technopolis-rabat-maroc.jpg/330px-Technopolis-rabat-maroc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Sala Al Jadida",
-    "wiki": "https://fr.wikipedia.org/wiki/Sala_Al_Jadida"
-  },
-  "Campus de Rabat||Maroc": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rabat_Tour_Hassan.jpg/330px-Rabat_Tour_Hassan.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Rabat",
-    "wiki": "https://fr.wikipedia.org/wiki/Rabat"
-  },
   "CentraleSupélec|GIF-SUR-YVETTE|France": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Gif_Hotel-de-Ville.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gif_Hotel-de-Ville.JPG/330px-Gif_Hotel-de-Ville.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Gif-sur-Yvette",
     "wiki": "https://fr.wikipedia.org/wiki/Gif-sur-Yvette"
-  },
-  "Doshisha University|KYOTO|Japon": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/960px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Kyoto",
-    "wiki": "https://en.wikipedia.org/wiki/Kyoto"
-  },
-  "ENAC||France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Montage_Toulouse_3.jpg/330px-Montage_Toulouse_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Toulouse",
-    "wiki": "https://fr.wikipedia.org/wiki/Toulouse"
-  },
-  "ENSAM Angers (Laval)|Laval|France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ch%C3%A2teau_Vieux_Laval_2.JPG/960px-Ch%C3%A2teau_Vieux_Laval_2.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Laval (Mayenne)",
-    "wiki": "https://fr.wikipedia.org/wiki/Laval_(Mayenne)"
-  },
-  "ENSAM Casablanca|Casablanca|Maroc": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Casablanca_mix.jpg/330px-Casablanca_mix.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Casablanca",
-    "wiki": "https://fr.wikipedia.org/wiki/Casablanca"
-  },
-  "ENSAM Meknès|Meknès|Maroc": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Walili_volubilis.jpg/330px-Walili_volubilis.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Meknès",
-    "wiki": "https://fr.wikipedia.org/wiki/Mekn%C3%A8s"
-  },
-  "ENSAM||France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Paris",
-    "wiki": "https://fr.wikipedia.org/wiki/Paris"
-  },
-  "ESCOLA TÈCNICA SUPERIOR D'ENGINYERIA INDUSTRIAL DE BARCELONA||Espagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Evening_light_over_Barcelona.jpg/330px-Evening_light_over_Barcelona.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Barcelona",
-    "wiki": "https://en.wikipedia.org/wiki/Barcelona"
-  },
-  "ESTP||France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/France_Mairie_de_Cachan.1.JPG/330px-France_Mairie_de_Cachan.1.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Cachan",
-    "wiki": "https://fr.wikipedia.org/wiki/Cachan"
-  },
-  "Ecole Nationale Supérieure de Mécanique Microtechniques - SUPMICROTECH||France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Besan%C3%A7on%2C_la_rue_de_la_Convention.jpg/330px-Besan%C3%A7on%2C_la_rue_de_la_Convention.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Besançon",
-    "wiki": "https://fr.wikipedia.org/wiki/Besan%C3%A7on"
-  },
-  "Ecole Nationale d'Ingénieurs de Tunis||Tunisie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vue_de_Tunis.jpg/330px-Vue_de_Tunis.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Tunis",
-    "wiki": "https://fr.wikipedia.org/wiki/Tunis"
-  },
-  "Ecole Navale Brest|LANVEOC|France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/275_Lanv%C3%A9oc.jpg/960px-275_Lanv%C3%A9oc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Lanvéoc",
-    "wiki": "https://fr.wikipedia.org/wiki/Lanv%C3%A9oc"
-  },
-  "Ecole Polytechnique de Montréal|Montréal|Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2025-11-14_InaugurationREM_Deux-Montagnes_Soraya_Martinez_Ferrada.jpg/960px-2025-11-14_InaugurationREM_Deux-Montagnes_Soraya_Martinez_Ferrada.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Soraya Martinez Ferrada",
-    "wiki": "https://fr.wikipedia.org/wiki/Soraya_Martinez_Ferrada"
-  },
-  "Ecole Supérieure du Soudage et de ses Applications (ESSA)||France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/0/02/Eglise_Yutz.JPG/330px-Eglise_Yutz.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Yutz",
-    "wiki": "https://fr.wikipedia.org/wiki/Yutz"
-  },
-  "Ecole d'Ingénieurs d'Antioquia (EIA)|Medellin|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MedellinCartel3.png/960px-MedellinCartel3.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Cartel de Medellín",
-    "wiki": "https://fr.wikipedia.org/wiki/Cartel_de_Medell%C3%ADn"
-  },
-  "Ecole de Technologie Supérieure Montréal|Montreal|Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2025-11-14_InaugurationREM_Deux-Montagnes_Soraya_Martinez_Ferrada.jpg/960px-2025-11-14_InaugurationREM_Deux-Montagnes_Soraya_Martinez_Ferrada.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Soraya Martinez Ferrada",
-    "wiki": "https://fr.wikipedia.org/wiki/Soraya_Martinez_Ferrada"
   },
   "Ecole nationale supérieure de mécanique et d'aérotechnique||France": {
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Poitiers_panorama_01.jpg/330px-Poitiers_panorama_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Poitiers",
     "wiki": "https://fr.wikipedia.org/wiki/Poitiers"
   },
-  "Georgia Tech Lorraine et Atlanta|Metz et Atlanta|États-Unis": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Metz_centre_ville.jpg/960px-Metz_centre_ville.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Metz",
-    "wiki": "https://fr.wikipedia.org/wiki/Metz"
+  "Ecole Nationale Supérieure de Mécanique Microtechniques - SUPMICROTECH||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Besan%C3%A7on%2C_la_rue_de_la_Convention.jpg/330px-Besan%C3%A7on%2C_la_rue_de_la_Convention.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Besançon",
+    "wiki": "https://fr.wikipedia.org/wiki/Besan%C3%A7on"
   },
-  "Hochschule Mannheim|Mannheim|Allemagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Mannheim.jpg/330px-Mannheim.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Mannheim",
-    "wiki": "https://fr.wikipedia.org/wiki/Mannheim"
+  "Ecole Navale Brest|LANVEOC|France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/275_Lanv%C3%A9oc.jpg/960px-275_Lanv%C3%A9oc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Lanvéoc",
+    "wiki": "https://fr.wikipedia.org/wiki/Lanv%C3%A9oc"
   },
-  "IFP School|PARIS|France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Ecole Supérieure du Soudage et de ses Applications (ESSA)||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/0/02/Eglise_Yutz.JPG/330px-Eglise_Yutz.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Yutz",
+    "wiki": "https://fr.wikipedia.org/wiki/Yutz"
+  },
+  "ENAC||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Montage_Toulouse_3.jpg/330px-Montage_Toulouse_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Toulouse",
+    "wiki": "https://fr.wikipedia.org/wiki/Toulouse"
+  },
+  "ENSAM||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Paris",
     "wiki": "https://fr.wikipedia.org/wiki/Paris"
   },
+  "ENSAM Angers (Laval)|Laval|France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ch%C3%A2teau_Vieux_Laval_2.JPG/330px-Ch%C3%A2teau_Vieux_Laval_2.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Laval (Mayenne)",
+    "wiki": "https://fr.wikipedia.org/wiki/Laval_(Mayenne)"
+  },
+  "ESTP||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/France_Mairie_de_Cachan.1.JPG/330px-France_Mairie_de_Cachan.1.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Cachan",
+    "wiki": "https://fr.wikipedia.org/wiki/Cachan"
+  },
+  "IAE Aix en Provence||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG/330px-Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Aix-en-Provence",
+    "wiki": "https://fr.wikipedia.org/wiki/Aix-en-Provence"
+  },
+  "IFP School|PARIS|France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Paris",
+    "wiki": "https://fr.wikipedia.org/wiki/Paris"
+  },
+  "Institut de Chalon-sur-Saône||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Chalon-sur-Sa%C3%B4ne_-_Quai_Gambetta_-_2.jpg/330px-Chalon-sur-Sa%C3%B4ne_-_Quai_Gambetta_-_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Chalon-sur-Saône",
+    "wiki": "https://fr.wikipedia.org/wiki/Chalon-sur-Sa%C3%B4ne"
+  },
+  "Institut de Chambéry||France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Chamb%C3%A9ry_depuis_les_Monts.JPG/330px-Chamb%C3%A9ry_depuis_les_Monts.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Chambéry",
+    "wiki": "https://fr.wikipedia.org/wiki/Chamb%C3%A9ry"
+  },
   "INSTN (Saclay, Cadarache, Cherbourg)|Cadarache (Saint-Paul-les-Durance) Saclay (Gif-sur-Yvette)|France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Photo_a%C3%A9rienne_CEA_Cadarache_vue_est_vers_ouest.jpg/960px-Photo_a%C3%A9rienne_CEA_Cadarache_vue_est_vers_ouest.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Centre CEA de Cadarache",
-    "wiki": "https://fr.wikipedia.org/wiki/Centre_CEA_de_Cadarache"
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mairie_Saclay.JPG/330px-Mairie_Saclay.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Saclay",
+    "wiki": "https://fr.wikipedia.org/wiki/Saclay"
   },
-  "Imperial College|Londres|Royaume-Uni": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Londres",
-    "wiki": "https://fr.wikipedia.org/wiki/Londres"
-  },
-  "Institut de technologie de Harbin|Harbin|Chine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Harbin_Montage.JPG/330px-Harbin_Montage.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Harbin",
-    "wiki": "https://fr.wikipedia.org/wiki/Harbin"
-  },
-  "Institut de technologie de Karlsruhe|Karlsruhe|Allemagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Aerial_image_of_the_Karlsruhe_Schlossgarten_%28view_from_the_south%29.jpg/330px-Aerial_image_of_the_Karlsruhe_Schlossgarten_%28view_from_the_south%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Karlsruhe",
-    "wiki": "https://fr.wikipedia.org/wiki/Karlsruhe"
-  },
-  "Institut indien de technologie de Kanpur|Kanpur|Inde": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/IIT_Kanpur.jpg/330px-IIT_Kanpur.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Kanpur",
-    "wiki": "https://fr.wikipedia.org/wiki/Kanpur"
-  },
-  "Institut militaire d'ingénierie|Rio de Janeiro|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/2026_FLAVIO_BOLSONARO_CANDIDATO_PRESIDENTE_TSE_%28280002551544%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Flávio Bolsonaro",
-    "wiki": "https://fr.wikipedia.org/wiki/Fl%C3%A1vio_Bolsonaro"
-  },
-  "Institute of Science Tokyo|Tokyo|Japon": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/330px-Tokyo_Tower%2C_Minato_City.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Tokyo",
-    "wiki": "https://fr.wikipedia.org/wiki/Tokyo"
-  },
-  "Instituto Tecnologico de Buenos Aires|Buenos Aires|Argentine": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/NASA_ISS006-E-24987.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Grand Buenos Aires",
-    "wiki": "https://fr.wikipedia.org/wiki/Grand_Buenos_Aires"
-  },
-  "KAIST||Corée du Sud": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Daejeon_metropolitan.png/330px-Daejeon_metropolitan.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Daejeon",
-    "wiki": "https://fr.wikipedia.org/wiki/Daejeon"
-  },
-  "Linkoping Institute of Technology|Linköping|Suède": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Stora_torget%2C_Link%C3%B6ping%2C_juli_2005.jpg/330px-Stora_torget%2C_Link%C3%B6ping%2C_juli_2005.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Linköping",
-    "wiki": "https://fr.wikipedia.org/wiki/Link%C3%B6ping"
-  },
-  "NTNU|Trondheim|Norvège": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Olav_der_Heilige07.jpg/960px-Olav_der_Heilige07.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Olaf II (roi de Norvège)",
-    "wiki": "https://fr.wikipedia.org/wiki/Olaf_II_(roi_de_Norv%C3%A8ge)"
-  },
-  "Nanjing University of Aeronautics and Astronautics|Nankin - Nanjing|Chine": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nanking_bodies_1937.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Massacre de Nankin",
-    "wiki": "https://fr.wikipedia.org/wiki/Massacre_de_Nankin"
+  "SUPELEC (Rennes, Gif, Metz)|Gif-sur-Yvette, Metz ou Rennes|France": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Metz_centre_ville.jpg/330px-Metz_centre_ville.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Metz",
+    "wiki": "https://fr.wikipedia.org/wiki/Metz"
   },
   "National Technical University of Athens||Grèce": {
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Athens_Montage_L.png/330px-Athens_Montage_L.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Athènes",
     "wiki": "https://fr.wikipedia.org/wiki/Ath%C3%A8nes"
+  },
+  "Budapest University of Technology and Economics|Budapest|Hongrie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Flag_of_Budapest_%282011-%29.svg/langfr-330px-Flag_of_Budapest_%282011-%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Budapest",
+    "wiki": "https://fr.wikipedia.org/wiki/Budapest"
+  },
+  "Institut indien de technologie de Kanpur|Kanpur|Inde": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/IIT_Kanpur.jpg/330px-IIT_Kanpur.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Kanpur",
+    "wiki": "https://fr.wikipedia.org/wiki/Kanpur"
   },
   "Politecnico di Bari|Bari|Italie": {
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bari_-_Lungomare_Imperatore_Augusto_%26_Mare.jpg/330px-Bari_-_Lungomare_Imperatore_Augusto_%26_Mare.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -244,15 +469,160 @@
     "alt": "Turin",
     "wiki": "https://fr.wikipedia.org/wiki/Turin"
   },
-  "Pontificia Universidad Católica de Valparaiso||Chili": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Raquel_Garrido_-_photo_15_oct_2015_-_1.jpg/960px-Raquel_Garrido_-_photo_15_oct_2015_-_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Raquel Garrido",
-    "wiki": "https://fr.wikipedia.org/wiki/Raquel_Garrido"
+  "Université de Naples Frederic II|Naples|Italie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Napoli_-_Maschio_Angioino_-_202209302342_3.jpg/330px-Napoli_-_Maschio_Angioino_-_202209302342_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Naples",
+    "wiki": "https://fr.wikipedia.org/wiki/Naples"
   },
-  "Queensland University of Technology|Brisbane (St Lucia)|Australie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Australia_-_Ireland_15-11-2006-2.jpg/960px-Australia_-_Ireland_15-11-2006-2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Australie-Irlande en rugby à XV",
-    "wiki": "https://fr.wikipedia.org/wiki/Australie-Irlande_en_rugby_%C3%A0_XV"
+  "Université de Pise|Pise|Italie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Piazza_dei_miracoli_-_aerial_panorama.jpg/330px-Piazza_dei_miracoli_-_aerial_panorama.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Pise",
+    "wiki": "https://fr.wikipedia.org/wiki/Pise"
+  },
+  "Université du Salento|Lecce|Italie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Collage_Lecce.jpg/330px-Collage_Lecce.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Lecce",
+    "wiki": "https://fr.wikipedia.org/wiki/Lecce"
+  },
+  "Doshisha University|KYOTO|Japon": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kyoto_montage.jpg/330px-Kyoto_montage.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Kyoto",
+    "wiki": "https://fr.wikipedia.org/wiki/Kyoto"
+  },
+  "Institute of Science Tokyo|Tokyo|Japon": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/330px-Tokyo_Tower%2C_Minato_City.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Tokyo",
+    "wiki": "https://fr.wikipedia.org/wiki/Tokyo"
+  },
+  "Université MIE|Tsu City|Japon": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Skyline_of_Tsu_City02.jpg/960px-Skyline_of_Tsu_City02.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Tsu",
+    "wiki": "https://fr.wikipedia.org/wiki/Tsu"
+  },
+  "Universiti Teknologi Petronas|Seri Iskandar|Malaisie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Seri_Iskandar.JPG/330px-Seri_Iskandar.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Seri Iskandar",
+    "wiki": "https://en.wikipedia.org/wiki/Seri_Iskandar"
+  },
+  "Campus de Rabat||Maroc": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rabat_Tour_Hassan.jpg/330px-Rabat_Tour_Hassan.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Rabat",
+    "wiki": "https://fr.wikipedia.org/wiki/Rabat"
+  },
+  "Campus de Rabat|Sala Al Jadida, Salé|Maroc": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rabat_Tour_Hassan.jpg/330px-Rabat_Tour_Hassan.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Rabat",
+    "wiki": "https://fr.wikipedia.org/wiki/Rabat"
+  },
+  "ENSAM Casablanca|Casablanca|Maroc": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Casablanca_mix.jpg/330px-Casablanca_mix.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Casablanca",
+    "wiki": "https://fr.wikipedia.org/wiki/Casablanca"
+  },
+  "ENSAM Meknès|Meknès|Maroc": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Walili_volubilis.jpg/330px-Walili_volubilis.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Meknès",
+    "wiki": "https://fr.wikipedia.org/wiki/Mekn%C3%A8s"
+  },
+  "(TEC) Instituto Tecnologico y de Estudios Superiores de Monterrey|Guadalajara|Mexique": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Zapopan_Guadalajara_Mexico_2.jpg/330px-Zapopan_Guadalajara_Mexico_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Guadalajara (Mexique)",
+    "wiki": "https://fr.wikipedia.org/wiki/Guadalajara_(Mexique)"
+  },
+  "Université Autonome de Yucatan|Mérida|Mexique": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Escudo_de_Merida_Yucatan.svg/langfr-330px-Escudo_de_Merida_Yucatan.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Mérida (Mexique)",
+    "wiki": "https://fr.wikipedia.org/wiki/M%C3%A9rida_(Mexique)"
+  },
+  "Université Ibero-americana|Mexico|Mexique": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Montaje.Ciudad_de_M%C3%A9xico.jpg/330px-Montaje.Ciudad_de_M%C3%A9xico.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Mexico",
+    "wiki": "https://fr.wikipedia.org/wiki/Mexico"
+  },
+  "NTNU|Trondheim|Norvège": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Flag_of_Trondheim.svg/langfr-330px-Flag_of_Trondheim.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Trondheim",
+    "wiki": "https://fr.wikipedia.org/wiki/Trondheim"
+  },
+  "Université d'Auckland|Auckland|Nouvelle-Zélande": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Auckland_Ferry_Terminals_%28old_and_new%29.jpg/330px-Auckland_Ferry_Terminals_%28old_and_new%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Auckland",
+    "wiki": "https://fr.wikipedia.org/wiki/Auckland"
+  },
+  "Université tecnologique de Panama|Panama|Panama": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bandera_de_Ciudad_de_Panam%C3%A1.svg/langfr-330px-Bandera_de_Ciudad_de_Panam%C3%A1.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Panama (ville)",
+    "wiki": "https://fr.wikipedia.org/wiki/Panama_(ville)"
+  },
+  "Université de Lodz|Lodz|Pologne": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Light_Move_Festival02%28js%29.jpg/330px-Light_Move_Festival02%28js%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Łódź",
+    "wiki": "https://fr.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA"
+  },
+  "Université de technologie de Brno|BRNO|République tchèque": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Brno_Montage_II.jpg/330px-Brno_Montage_II.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Brno",
+    "wiki": "https://fr.wikipedia.org/wiki/Brno"
+  },
+  "Université polytechnique de Bucarest|Bucarest|Roumanie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/ROU_Bucharest_Flag.svg/langfr-330px-ROU_Bucharest_Flag.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bucarest",
+    "wiki": "https://fr.wikipedia.org/wiki/Bucarest"
+  },
+  "Imperial College|Londres|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Londres",
+    "wiki": "https://fr.wikipedia.org/wiki/Londres"
+  },
+  "Université de Bristol|Bristol|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bristol_landmarks_collage.png/330px-Bristol_landmarks_collage.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Bristol (Royaume-Uni)",
+    "wiki": "https://fr.wikipedia.org/wiki/Bristol_(Royaume-Uni)"
+  },
+  "Université de Cardiff|Cardiff|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Flag_of_Cardiff.svg/langfr-330px-Flag_of_Cardiff.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Cardiff",
+    "wiki": "https://fr.wikipedia.org/wiki/Cardiff"
+  },
+  "Université de Cranfield|Cranfield|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cranfield_-_geograph.org.uk_-_277478.jpg/330px-Cranfield_-_geograph.org.uk_-_277478.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Cranfield",
+    "wiki": "https://fr.wikipedia.org/wiki/Cranfield"
+  },
+  "Université de Heriot-Watt|Edimbourg|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Flag_of_Edinburgh.svg/langfr-330px-Flag_of_Edinburgh.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Édimbourg",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89dimbourg"
+  },
+  "Université de Heriot-Watt, site Orcades|îles Orcades|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Orkney_Islands_UK_relief_location_map.jpg/330px-Orkney_Islands_UK_relief_location_map.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Orcades",
+    "wiki": "https://fr.wikipedia.org/wiki/Orcades"
+  },
+  "Université de Lancaster|Lancaster|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lancaster_Old_Town_Hall.jpg/330px-Lancaster_Old_Town_Hall.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Lancastre (Royaume-Uni)",
+    "wiki": "https://fr.wikipedia.org/wiki/Lancastre_(Royaume-Uni)"
+  },
+  "Université de Loughborough|Loughborough|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Loughborough_Town_Hall_-_geograph.org.uk_-_3932.jpg/330px-Loughborough_Town_Hall_-_geograph.org.uk_-_3932.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Loughborough",
+    "wiki": "https://fr.wikipedia.org/wiki/Loughborough"
+  },
+  "Université de Southampton|Southampton|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Flag_of_Southampton.png/330px-Flag_of_Southampton.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Southampton",
+    "wiki": "https://fr.wikipedia.org/wiki/Southampton"
+  },
+  "Université de Strathclyde|Glasgow|Royaume-Uni": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flag_of_Glasgow.svg/langfr-330px-Flag_of_Glasgow.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Glasgow",
+    "wiki": "https://fr.wikipedia.org/wiki/Glasgow"
+  },
+  "Linkoping Institute of Technology|Linköping|Suède": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Stora_torget%2C_Link%C3%B6ping%2C_juli_2005.jpg/330px-Stora_torget%2C_Link%C3%B6ping%2C_juli_2005.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Linköping",
+    "wiki": "https://fr.wikipedia.org/wiki/Link%C3%B6ping"
   },
   "Royal Institute of Technology (KTH)|Stockholm|Suède": {
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Dramaten_September_2012.jpg/330px-Dramaten_September_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -264,369 +634,24 @@
     "alt": "Stockholm",
     "wiki": "https://fr.wikipedia.org/wiki/Stockholm"
   },
-  "SUPELEC (Rennes, Gif, Metz)|Gif-sur-Yvette, Metz ou Rennes|France": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gif_Hotel-de-Ville.JPG/330px-Gif_Hotel-de-Ville.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Gif-sur-Yvette",
-    "wiki": "https://fr.wikipedia.org/wiki/Gif-sur-Yvette"
-  },
-  "UNESP Sao Paulo|Guaratinguetá|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Freigalvao.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Antoine de Sainte-Anne Galvão",
-    "wiki": "https://fr.wikipedia.org/wiki/Antoine_de_Sainte-Anne_Galv%C3%A3o"
-  },
-  "UNICAMP|Campinas|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ruegg_Francois.jpg/960px-Ruegg_Francois.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "François Ruegg",
-    "wiki": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ruegg"
-  },
-  "UT Istanbul|ISTANBUL|Turquie": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Whirling_Sufi_Protester_wearing_gas_mask_in_Gezi_Park.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Mouvement protestataire de 2013 en Turquie",
-    "wiki": "https://fr.wikipedia.org/wiki/Mouvement_protestataire_de_2013_en_Turquie"
-  },
-  "Universidade Estácio Belém|Belém (Etat de Para)|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Deiveson_Figueiredo_2024.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Deiveson Figueiredo",
-    "wiki": "https://fr.wikipedia.org/wiki/Deiveson_Figueiredo"
-  },
-  "Universidade Federal de Minas Gerais|Belo Horizonte|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Borrachinha_galo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Paulo Costa (MMA)",
-    "wiki": "https://fr.wikipedia.org/wiki/Paulo_Costa_(MMA)"
-  },
-  "Universiti Teknologi Petronas|Seri Iskandar|Malaisie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sultan_Azlan_Shah_Airport.JPG/960px-Sultan_Azlan_Shah_Airport.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Aéroport Sultan Azlan Shah",
-    "wiki": "https://fr.wikipedia.org/wiki/A%C3%A9roport_Sultan_Azlan_Shah"
-  },
-  "Université Austral|Pilar (à environ 50km au nord-ouest du centre de Buenos Aires)|Argentine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8701%29.jpg/960px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8701%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Franco Colapinto",
-    "wiki": "https://fr.wikipedia.org/wiki/Franco_Colapinto"
-  },
-  "Université Autonome de Yucatan|Mérida|Mexique": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Collage_Merida_Yucatan.jpg/960px-Collage_Merida_Yucatan.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Mérida (Mexique)",
-    "wiki": "https://fr.wikipedia.org/wiki/M%C3%A9rida_(Mexique)"
-  },
-  "Université Beihang||Chine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%A4%9C%E6%99%AF.jpg/330px-%E5%A4%A9%E5%AE%89%E9%97%A8%E5%A4%9C%E6%99%AF.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Pékin",
-    "wiki": "https://fr.wikipedia.org/wiki/P%C3%A9kin"
-  },
-  "Université Carlos III|Madrid|Espagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg/330px-Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Madrid",
-    "wiki": "https://en.wikipedia.org/wiki/Madrid"
-  },
-  "Université Del Norte|Baranquilla|Colombie": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Congoespejo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Carnaval de Barranquilla",
-    "wiki": "https://fr.wikipedia.org/wiki/Carnaval_de_Barranquilla"
-  },
-  "Université EAFIT|Medellin|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MedellinCartel3.png/960px-MedellinCartel3.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Cartel de Medellín",
-    "wiki": "https://fr.wikipedia.org/wiki/Cartel_de_Medell%C3%ADn"
-  },
-  "Université El Bosque|Bogota|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Bogota",
-    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
-  },
-  "Université Estaduale d'Amazonie|Manaus|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_31%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Diego Lopes",
-    "wiki": "https://fr.wikipedia.org/wiki/Diego_Lopes"
-  },
-  "Université Fédérale Rio Grande do Norte|Natal|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Lito_Sousa_2022.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Lito Sousa",
-    "wiki": "https://fr.wikipedia.org/wiki/Lito_Sousa"
-  },
-  "Université Fédérale de Bahia|Salvador de Bahia|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Salvador_BA_%28cropped%29_2.jpg/330px-Salvador_BA_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Salvador, Bahia",
-    "wiki": "https://en.wikipedia.org/wiki/Salvador%2C_Bahia"
-  },
-  "Université Fédérale de Ceara|Fortaleza|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Humberto_Castelo_Branco%2C_presidente_do_Brasil%2C_1964.jpg/960px-Humberto_Castelo_Branco%2C_presidente_do_Brasil%2C_1964.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Humberto de Alencar Castelo Branco",
-    "wiki": "https://fr.wikipedia.org/wiki/Humberto_de_Alencar_Castelo_Branco"
-  },
-  "Université Fédérale de Espirito Santo|Vitoria|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Vitoria_-_Plaza_de_la_Virgen_Blanca%2C_Escultura_vegetal_Vitoria_Gasteiz_%21.jpg/960px-Vitoria_-_Plaza_de_la_Virgen_Blanca%2C_Escultura_vegetal_Vitoria_Gasteiz_%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Vitoria-Gasteiz",
-    "wiki": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
-  },
-  "Université Fédérale de Itajuba|Recife|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rafael_C%C3%A2mara_in_2022.jpg/960px-Rafael_C%C3%A2mara_in_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Rafael Câmara",
-    "wiki": "https://fr.wikipedia.org/wiki/Rafael_C%C3%A2mara"
-  },
-  "Université Fédérale de Para|Belém|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Deiveson_Figueiredo_2024.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Deiveson Figueiredo",
-    "wiki": "https://fr.wikipedia.org/wiki/Deiveson_Figueiredo"
-  },
-  "Université Fédérale de Pernambuco|Recife|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rafael_C%C3%A2mara_in_2022.jpg/960px-Rafael_C%C3%A2mara_in_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Rafael Câmara",
-    "wiki": "https://fr.wikipedia.org/wiki/Rafael_C%C3%A2mara"
-  },
-  "Université Fédérale de Rio de Janeiro|Rio de Janeiro|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/2026_FLAVIO_BOLSONARO_CANDIDATO_PRESIDENTE_TSE_%28280002551544%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Flávio Bolsonaro",
-    "wiki": "https://fr.wikipedia.org/wiki/Fl%C3%A1vio_Bolsonaro"
-  },
-  "Université Ibero-americana|Mexico|Mexique": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Montaje.Ciudad_de_M%C3%A9xico.jpg/330px-Montaje.Ciudad_de_M%C3%A9xico.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Mexico",
-    "wiki": "https://fr.wikipedia.org/wiki/Mexico"
-  },
-  "Université Libre de Colombie|Bogota|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Bogota",
-    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
-  },
-  "Université MIE|Tsu City|Japon": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Skyline_of_Tsu_City02.jpg/960px-Skyline_of_Tsu_City02.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Tsu",
-    "wiki": "https://fr.wikipedia.org/wiki/Tsu"
-  },
-  "Université Nationale de Colombie|Bogota|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Bogota",
-    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
-  },
-  "Université Nationale de Cordoba|Cordoba|Argentine": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/5/56/Joaqu%C3%ADn_Panichelli_2023.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Joaquín Panichelli",
-    "wiki": "https://fr.wikipedia.org/wiki/Joaqu%C3%ADn_Panichelli"
-  },
-  "Université Nationale de Cuyo|Mendoza|Argentine": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mendoza_Ciudad.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Mendoza (Argentine)",
-    "wiki": "https://fr.wikipedia.org/wiki/Mendoza_(Argentine)"
-  },
-  "Université Nationale du Littoral|Santa Fé|Argentine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Casa_de_Gobierno_de_Santa_Fe.jpg/960px-Casa_de_Gobierno_de_Santa_Fe.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Santa Fe (Argentine)",
-    "wiki": "https://fr.wikipedia.org/wiki/Santa_Fe_(Argentine)"
-  },
-  "Université Polytechnique de Madrid/ETSII|Madrid|Espagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg/330px-Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Madrid",
-    "wiki": "https://en.wikipedia.org/wiki/Madrid"
-  },
-  "Université Pontificia Bolivariana Bucaramanga|Medellin|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MedellinCartel3.png/960px-MedellinCartel3.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Cartel de Medellín",
-    "wiki": "https://fr.wikipedia.org/wiki/Cartel_de_Medell%C3%ADn"
-  },
-  "Université Pontificia Javeriana|Bogota|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Bogota",
-    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
-  },
-  "Université RWTH Aachen University|Aix la Chapelle|Allemagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aachen_aerial_view_10-2017_img2.jpg/330px-Aachen_aerial_view_10-2017_img2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Aix-la-Chapelle",
-    "wiki": "https://fr.wikipedia.org/wiki/Aix-la-Chapelle"
-  },
-  "Université Shanghai JiaoTong|Shanghai|Chine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Shanghai_montage_1.jpg/330px-Shanghai_montage_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Shanghai",
-    "wiki": "https://fr.wikipedia.org/wiki/Shanghai"
-  },
-  "Université Texas A&M|College Station - Texas|États-Unis": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/TAMUcampus.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "College Station",
-    "wiki": "https://fr.wikipedia.org/wiki/College_Station"
-  },
-  "Université Tongji|Shanghai|Chine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Shanghai_montage_1.jpg/330px-Shanghai_montage_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Shanghai",
-    "wiki": "https://fr.wikipedia.org/wiki/Shanghai"
-  },
-  "Université Xi'an Jiaotong|Xi'An|Chine": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Xi%27an_montage.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Xi'an",
-    "wiki": "https://fr.wikipedia.org/wiki/Xi'an"
-  },
-  "Université d'Auckland|Auckland|Nouvelle-Zélande": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Auckland_Ferry_Terminals_%28old_and_new%29.jpg/330px-Auckland_Ferry_Terminals_%28old_and_new%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Auckland",
-    "wiki": "https://fr.wikipedia.org/wiki/Auckland"
-  },
-  "Université de Brasilia|Brasilia|Brésil": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Gabriel_Bonfim_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Gabriel Bonfim",
-    "wiki": "https://fr.wikipedia.org/wiki/Gabriel_Bonfim"
-  },
-  "Université de Bristol|Bristol|Royaume-Uni": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bristol_landmarks_collage.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Bristol (Royaume-Uni)",
-    "wiki": "https://fr.wikipedia.org/wiki/Bristol_(Royaume-Uni)"
-  },
-  "Université de Cardiff|Cardiff|Royaume-Uni": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Tom_Ellis_%282016%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Tom Ellis",
-    "wiki": "https://fr.wikipedia.org/wiki/Tom_Ellis"
-  },
-  "Université de Chongqing|Chongqing|Chine": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/03077_entering_Huaxinjie_%2820191224142227%29.jpg/960px-03077_entering_Huaxinjie_%2820191224142227%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Métro de Chongqing",
-    "wiki": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Chongqing"
-  },
-  "Université de Cranfield|Cranfield|Royaume-Uni": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cranfield_-_geograph.org.uk_-_277478.jpg/330px-Cranfield_-_geograph.org.uk_-_277478.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Cranfield",
-    "wiki": "https://fr.wikipedia.org/wiki/Cranfield"
-  },
-  "Université de Heriot-Watt, site Orcades|îles Orcades|Royaume-Uni": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Base_Orcadas_CAV_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Orcadas Base",
-    "wiki": "https://en.wikipedia.org/wiki/Orcadas_Base"
-  },
-  "Université de Heriot-Watt|Edimbourg|Royaume-Uni": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Prince_Edward_2025.jpg/960px-Prince_Edward_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Edward d'Édimbourg",
-    "wiki": "https://fr.wikipedia.org/wiki/Edward_d%27%C3%89dimbourg"
-  },
-  "Université de Lancaster|Lancaster|Royaume-Uni": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lancaster_Old_Town_Hall.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Lancastre (Royaume-Uni)",
-    "wiki": "https://fr.wikipedia.org/wiki/Lancastre_(Royaume-Uni)"
-  },
-  "Université de Laval-Alérion|Québec|Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Quebec_City_Montage_2016.jpg/960px-Quebec_City_Montage_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Québec (ville)",
-    "wiki": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec_(ville)"
-  },
-  "Université de Lodz|Lodz|Pologne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Light_Move_Festival02%28js%29.jpg/330px-Light_Move_Festival02%28js%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Łódź",
-    "wiki": "https://fr.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA"
-  },
-  "Université de Los Andes-UNIANDES|Bogota|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Casa_Cural_de_la_Catedral_2.jpg/330px-Casa_Cural_de_la_Catedral_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Bogota",
-    "wiki": "https://fr.wikipedia.org/wiki/Bogota"
-  },
-  "Université de Loughborough|Loughborough|Royaume-Uni": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Loughborough_Town_Hall_-_geograph.org.uk_-_3932.jpg/330px-Loughborough_Town_Hall_-_geograph.org.uk_-_3932.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Loughborough",
-    "wiki": "https://fr.wikipedia.org/wiki/Loughborough"
-  },
   "Université de Lund|Lund|Suède": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lunds_domkyrka_i_maj-1.jpg/960px-Lunds_domkyrka_i_maj-1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lunds_domkyrka_i_maj-1.jpg/330px-Lunds_domkyrka_i_maj-1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Lund (Suède)",
     "wiki": "https://fr.wikipedia.org/wiki/Lund_(Su%C3%A8de)"
   },
-  "Université de Melbourne|Melbourne|Australie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Melbourne_montage_6.jpg/330px-Melbourne_montage_6.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Melbourne",
-    "wiki": "https://fr.wikipedia.org/wiki/Melbourne"
-  },
-  "Université de Naples Frederic II|Naples|Italie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Napoli_-_Maschio_Angioino_-_202209302342_3.jpg/330px-Napoli_-_Maschio_Angioino_-_202209302342_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Naples",
-    "wiki": "https://fr.wikipedia.org/wiki/Naples"
-  },
-  "Université de New South Wales|Sydney|Australie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sydney_six_frame_montage.jpg/330px-Sydney_six_frame_montage.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Sydney",
-    "wiki": "https://fr.wikipedia.org/wiki/Sydney"
-  },
-  "Université de Pise|Pise|Italie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Piazza_dei_miracoli_-_aerial_panorama.jpg/330px-Piazza_dei_miracoli_-_aerial_panorama.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Pise",
-    "wiki": "https://fr.wikipedia.org/wiki/Pise"
-  },
-  "Université de Queensland|Brisbane (St Lucia)|Australie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Australia_-_Ireland_15-11-2006-2.jpg/960px-Australia_-_Ireland_15-11-2006-2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Australie-Irlande en rugby à XV",
-    "wiki": "https://fr.wikipedia.org/wiki/Australie-Irlande_en_rugby_%C3%A0_XV"
-  },
-  "Université de Sao Paulo|Sao Paulo|Brésil": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg/330px-Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "São Paulo",
-    "wiki": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo"
-  },
-  "Université de Sherbrooke|Sherbrooke|Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sherb.jpg/330px-Sherb.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Sherbrooke",
-    "wiki": "https://fr.wikipedia.org/wiki/Sherbrooke"
-  },
-  "Université de Southampton|Southampton|Royaume-Uni": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/RMS_Titanic_3.jpg/960px-RMS_Titanic_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Titanic",
-    "wiki": "https://fr.wikipedia.org/wiki/Titanic"
-  },
-  "Université de Strathclyde|Glasgow|Royaume-Uni": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Glasgow_-_aerial_-_2025-04-17_14.jpg/330px-Glasgow_-_aerial_-_2025-04-17_14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Glasgow",
-    "wiki": "https://en.wikipedia.org/wiki/Glasgow"
-  },
-  "Université de Toronto||Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg/330px-Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Toronto",
-    "wiki": "https://fr.wikipedia.org/wiki/Toronto"
-  },
-  "Université de Valladolid/ETSII|Valladolid|Espagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ciudad_de_Valladolid%2C_desde_el_aire.jpg/330px-Ciudad_de_Valladolid%2C_desde_el_aire.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Valladolid",
-    "wiki": "https://fr.wikipedia.org/wiki/Valladolid"
-  },
-  "Université de technologie de Brno|BRNO|République tchèque": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/JiriProchazka2022.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Jiří Procházka",
-    "wiki": "https://fr.wikipedia.org/wiki/Ji%C5%99%C3%AD_Proch%C3%A1zka"
-  },
-  "Université du Pays Basque/ETSI|Bilbao|Espagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Collage_de_Bilbao%2C_Pa%C3%ADs_Vasco%2C_Espa%C3%B1a.png/330px-Collage_de_Bilbao%2C_Pa%C3%ADs_Vasco%2C_Espa%C3%B1a.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Bilbao",
-    "wiki": "https://en.wikipedia.org/wiki/Bilbao"
-  },
-  "Université du Québec à Rimouski, site Lévis|Lévi|Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Levi%2C_from_The_Twelve_Sons_of_Jacob_MET_DP873205.jpg/330px-Levi%2C_from_The_Twelve_Sons_of_Jacob_MET_DP873205.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Lévi",
-    "wiki": "https://fr.wikipedia.org/wiki/L%C3%A9vi"
-  },
-  "Université du Québec à Rimouski|Rimouski|Canada": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Rimouski%2C_Quebec.jpg/330px-Rimouski%2C_Quebec.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Rimouski",
-    "wiki": "https://fr.wikipedia.org/wiki/Rimouski"
-  },
-  "Université du Salento|Lecce|Italie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Collage_Lecce.jpg/330px-Collage_Lecce.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Lecce",
-    "wiki": "https://fr.wikipedia.org/wiki/Lecce"
-  },
-  "Université polytechnique de Bucarest|Bucarest|Roumanie": {
-    "img": "https://upload.wikimedia.org/wikipedia/commons/4/43/Dudu_Georgescu.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "alt": "Dudu Georgescu",
-    "wiki": "https://fr.wikipedia.org/wiki/Dudu_Georgescu"
-  },
-  "Université technique de Dresde|Dresde|Allemagne": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Dresden_Montage_%282016%29.png/330px-Dresden_Montage_%282016%29.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Dresde",
-    "wiki": "https://fr.wikipedia.org/wiki/Dresde"
-  },
-  "Université technologique de Pereira|Pereira|Colombie": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pereiraskyleview.png/960px-Pereiraskyleview.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Pereira (Colombie)",
-    "wiki": "https://fr.wikipedia.org/wiki/Pereira_(Colombie)"
-  },
-  "Université tecnologique de Panama|Panama|Panama": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Panama_Papers_%28148830809%29.jpeg/960px-Panama_Papers_%28148830809%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "alt": "Panama City",
-    "wiki": "https://en.wikipedia.org/wiki/Panama_City"
-  },
   "West University||Suède": {
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Trollh%C3%A4ttan_station_2012.JPG/960px-Trollh%C3%A4ttan_station_2012.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Trollh%C3%A4ttan_station_2012.JPG/330px-Trollh%C3%A4ttan_station_2012.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": "Trollhättan (commune)",
     "wiki": "https://fr.wikipedia.org/wiki/Trollh%C3%A4ttan_(commune)"
+  },
+  "Ecole Nationale d'Ingénieurs de Tunis||Tunisie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vue_de_Tunis.jpg/330px-Vue_de_Tunis.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Tunis",
+    "wiki": "https://fr.wikipedia.org/wiki/Tunis"
+  },
+  "UT Istanbul|ISTANBUL|Turquie": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%C4%B0stanbul_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.svg/langfr-330px-%C4%B0stanbul_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Istanbul",
+    "wiki": "https://fr.wikipedia.org/wiki/Istanbul"
   }
 }
